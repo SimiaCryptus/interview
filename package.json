@@ -1,0 +1,64 @@
+{
+  "name": "@cognotik/interview",
+  "version": "1.0.0",
+  "description": "Local-first, offline-capable PWA and embeddable Web Component for agent-produced, human-completed interviews, quizzes, polls, and technical decisions with text & speech support.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "SimiaCryptus",
+  "homepage": "https://interview.cognotik.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SimiaCryptus/interview.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "sideEffects": false,
+  "bin": {
+    "cognotik-interview": "./dist/cognotik-interview.mjs"
+  },
+  "exports": {
+    ".": "./src/component/cognotik-interview.js",
+    "./core": "./src/core/index.js"
+  },
+  "files": [
+    "src/core",
+    "src/platform",
+    "src/component",
+    "styles",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "npx http-server -p 4173 -c-1 .",
+    "preview": "npx http-server -p 4173 -c-1 dist",
+    "build": "node scripts/build.mjs",
+    "lint": "eslint src tests scripts cli --max-warnings=0",
+    "lint:fix": "eslint src tests scripts cli --fix --max-warnings=0",
+    "lint:css": "stylelint 'styles/**/*.css'",
+    "lint:css:fix": "stylelint 'styles/**/*.css' --fix",
+    "lint:html": "htmlhint index.html docs.html embed.html examples/embed.html",
+    "lint:md": "markdownlint-cli2 'README.md' 'COGNOTIK.md' 'CONTRIBUTING.md' 'docs/**/*.md'",
+    "lint:all": "npm run lint && npm run lint:css && npm run lint:html && npm run lint:md",
+    "format": "prettier --write 'src/**/*.js' 'tests/**/*.js' 'scripts/**/*.mjs' 'cli/**/*.mjs' 'styles/**/*.css' 'index.html' 'docs.html' 'embed.html' 'examples/embed.html' 'README.md' 'COGNOTIK.md' 'CONTRIBUTING.md' 'docs/**/*.md' 'entry.json' 'package.json'",
+    "format:check": "prettier --check 'src/**/*.js' 'tests/**/*.js' 'scripts/**/*.mjs' 'cli/**/*.mjs' 'styles/**/*.css' 'index.html' 'docs.html' 'embed.html' 'examples/embed.html' 'README.md' 'COGNOTIK.md' 'CONTRIBUTING.md' 'docs/**/*.md' 'entry.json' 'package.json'",
+    "test": "node --test tests/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-lines=80 --test-coverage-branches=70 --test-coverage-functions=80 --test-coverage-include='src/core/**/*.js' tests/*.test.js",
+    "theme:solve": "node ../../.themecad/themecad.mjs solve theme.themecad.js --strict --json",
+    "theme:check": "node ../../.themecad/themecad.mjs inspect theme.themecad.js --strict --json",
+    "icons": "node scripts/generate-icons.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "eslint": "^9.22.0",
+    "globals": "^16.0.0",
+    "htmlhint": "^1.1.4",
+    "markdownlint-cli2": "^0.17.2",
+    "prettier": "^3.5.3",
+    "stylelint": "^16.16.0",
+    "stylelint-config-standard": "^37.0.0",
+    "stylelint-prettier": "^5.0.3"
+  }
+}

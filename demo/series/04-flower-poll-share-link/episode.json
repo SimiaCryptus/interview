@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "slug": "04-flower-poll-share-link",
+  "title": "Botanical Personality Poll & Shareable Link",
+  "projectName": "Cognotik Interview",
+  "generatedAt": "2026-12-14T15:53:11.423Z",
+  "stats": {
+    "sectionsTotal": 4,
+    "sectionsPassed": 3,
+    "sectionsFailed": 0,
+    "screenshots": 2
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 23.12,
+    "cueCount": 3
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Botanical Personality Poll & Shareable Link",
+      "status": "running",
+      "entries": []
+    },
+    {
+      "title": "Load Flower Personality Poll",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Botanical personality poll first question",
+          "imageRelPath": "screenshots/01-01-poll-start.png",
+          "alt": "Botanical personality poll first question"
+        }
+      ]
+    },
+    {
+      "title": "Complete Weighted Poll Questions",
+      "status": "passed",
+      "entries": []
+    },
+    {
+      "title": "Inspect Winning Archetype Result",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Midnight Orchid archetype result card and shareable summary",
+          "imageRelPath": "screenshots/02-02-poll-result.png",
+          "alt": "Midnight Orchid archetype result card and shareable summary"
+        }
+      ]
+    }
+  ]
+}

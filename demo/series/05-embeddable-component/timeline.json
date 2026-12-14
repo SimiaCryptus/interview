@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "slug": "05-embeddable-component",
+  "title": "Embeddable Web Component & Host Theme Sync",
+  "projectName": "Cognotik Interview",
+  "generatedAt": "2026-12-14T15:53:45.748Z",
+  "clockOriginEpochMs": 1797263599441,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 25840,
+    "rawVideoDurationMs": 25320
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 25840,
+      "durationMs": 25840,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Embeddable Web Component & Host Theme Sync",
+        "status": "running",
+        "startMs": 1,
+        "endMs": 1,
+        "durationMs": 0
+      },
+      {
+        "title": "Load Multi-Instance Host Page",
+        "status": "passed",
+        "startMs": 592,
+        "endMs": 8323,
+        "durationMs": 7731
+      },
+      {
+        "title": "Interact Independently & Observe Live Host State",
+        "status": "passed",
+        "startMs": 8323,
+        "endMs": 16386,
+        "durationMs": 8063
+      },
+      {
+        "title": "Synchronize Host Theme",
+        "status": "passed",
+        "startMs": 16386,
+        "endMs": 23424,
+        "durationMs": 7038
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 629,
+      "endMs": 7669,
+      "durationMs": 7040,
+      "data": {
+        "cueIndex": 1,
+        "text": "Cognotik Interview ships as a reusable Shadow DOM Web Component that embeds cleanly on any third-party page.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 1
+    },
+    {
+      "kind": "screenshot",
+      "label": "01-embed-initial",
+      "startMs": 8135,
+      "endMs": 8323,
+      "data": {
+        "slug": "01-embed-initial",
+        "narrative": "Two isolated <cognotik-interview> instances on one host page",
+        "imageRelPath": "screenshots/01-01-embed-initial.png",
+        "index": 1
+      },
+      "id": 2,
+      "durationMs": 188
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 8323,
+      "endMs": 15763,
+      "durationMs": 7440,
+      "data": {
+        "cueIndex": 2,
+        "text": "Two independent instances run side-by-side without state collisions, emitting live JSON events back to the host page.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 3
+    },
+    {
+      "kind": "click",
+      "label": "A Strong ACID (Serializable / Snapshot) ★ Recommended Zero overselling; slightly",
+      "startMs": 8323,
+      "endMs": 8405,
+      "point": {
+        "x": 343,
+        "y": 626.4,
+        "normX": 0.2382,
+        "normY": 0.6264
+      },
+      "box": {
+        "x": 77.4,
+        "y": 568,
+        "width": 531.2,
+        "height": 116.8,
+        "normX": 0.0537,
+        "normY": 0.568,
+        "normWidth": 0.3689,
+        "normHeight": 0.1168
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "radio",
+        "text": "A Strong ACID (Serializable / Snapshot) ★ Recommended Zero overselling; slightly"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 4,
+      "durationMs": 82
+    },
+    {
+      "kind": "click",
+      "label": "A A sunny farmers market and spontaneous coffee with friends",
+      "startMs": 8406,
+      "endMs": 8456,
+      "point": {
+        "x": 1049,
+        "y": 450.8,
+        "normX": 0.7285,
+        "normY": 0.4508
+      },
+      "box": {
+        "x": 783.4,
+        "y": 438.3,
+        "width": 531.2,
+        "height": 25,
+        "normX": 0.544,
+        "normY": 0.4383,
+        "normWidth": 0.3689,
+        "normHeight": 0.025
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "radio",
+        "text": "A A sunny farmers market and spontaneous coffee with friends"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 5,
+      "durationMs": 50
+    },
+    {
+      "kind": "screenshot",
+      "label": "02-embed-events",
+      "startMs": 16239,
+      "endMs": 16386,
+      "data": {
+        "slug": "02-embed-events",
+        "narrative": "Independent host event readouts updated live",
+        "imageRelPath": "screenshots/02-02-embed-events.png",
+        "index": 2
+      },
+      "id": 6,
+      "durationMs": 147
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 16386,
+      "endMs": 22786,
+      "durationMs": 6400,
+      "data": {
+        "cueIndex": 3,
+        "text": "Switching the host theme attribute synchronizes ThemeCAD tokens across every embedded instance instantly.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 7
+    },
+    {
+      "kind": "select",
+      "label": "host-theme",
+      "startMs": 16386,
+      "endMs": 16422,
+      "point": {
+        "x": 1377,
+        "y": 50.5,
+        "normX": 0.9563,
+        "normY": 0.0505
+      },
+      "box": {
+        "x": 1338,
+        "y": 41,
+        "width": 78,
+        "height": 19,
+        "normX": 0.9292,
+        "normY": 0.041,
+        "normWidth": 0.0542,
+        "normHeight": 0.019
+      },
+      "target": {
+        "tag": "select",
+        "id": "host-theme",
+        "text": "Dark Light Nordic Emerald Solarized"
+      },
+      "data": {
+        "value": "light"
+      },
+      "id": 8,
+      "durationMs": 36
+    },
+    {
+      "kind": "screenshot",
+      "label": "03-embed-light-theme",
+      "startMs": 23260,
+      "endMs": 23424,
+      "data": {
+        "slug": "03-embed-light-theme",
+        "narrative": "Host theme switch synced across both embedded components",
+        "imageRelPath": "screenshots/03-03-embed-light-theme.png",
+        "index": 3
+      },
+      "id": 9,
+      "durationMs": 164
+    }
+  ]
+}

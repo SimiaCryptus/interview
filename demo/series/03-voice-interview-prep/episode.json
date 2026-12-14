@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-voice-interview-prep",
+  "title": "Interview Prep, Speech Controls & Rubric",
+  "projectName": "Cognotik Interview",
+  "generatedAt": "2026-12-14T15:52:39.228Z",
+  "stats": {
+    "sectionsTotal": 4,
+    "sectionsPassed": 3,
+    "sectionsFailed": 0,
+    "screenshots": 3
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 30.92,
+    "cueCount": 4
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Interview Prep, Speech Controls & Rubric",
+      "status": "running",
+      "entries": []
+    },
+    {
+      "title": "Load Mock Interview & Open Speech Bar",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Speech bar with TTS read-aloud, rate selector, and voice command controls",
+          "imageRelPath": "screenshots/01-01-speech-bar.png",
+          "alt": "Speech bar with TTS read-aloud, rate selector, and voice command controls"
+        }
+      ]
+    },
+    {
+      "title": "Draft Response & Reveal Self-Check Rubric",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Freeform system design draft with self-check rubric revealed",
+          "imageRelPath": "screenshots/02-02-rubric-check.png",
+          "alt": "Freeform system design draft with self-check rubric revealed"
+        }
+      ]
+    },
+    {
+      "title": "Confidence Rating & Transcript Export",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Completed interview prep transcript ready for coaching agent",
+          "imageRelPath": "screenshots/03-03-prep-transcript.png",
+          "alt": "Completed interview prep transcript ready for coaching agent"
+        }
+      ]
+    }
+  ]
+}

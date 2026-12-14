@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-technical-decision-adr",
+  "title": "Technical Decisions & ADR Export",
+  "projectName": "Cognotik Interview",
+  "generatedAt": "2026-12-14T15:51:14.434Z",
+  "clockOriginEpochMs": 1797263430095,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 42000,
+    "rawVideoDurationMs": 41480
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 42000,
+      "durationMs": 42000,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Technical Decisions & ADR Export",
+        "status": "running",
+        "startMs": 0,
+        "endMs": 0,
+        "durationMs": 0
+      },
+      {
+        "title": "Review Recommended Decision & Blind Mode",
+        "status": "passed",
+        "startMs": 708,
+        "endMs": 16990,
+        "durationMs": 16282
+      },
+      {
+        "title": "Select Alternative & Add Per-Option Caveat",
+        "status": "passed",
+        "startMs": 16990,
+        "endMs": 23978,
+        "durationMs": 6988
+      },
+      {
+        "title": "Multi-Select Capabilities & Export ADR",
+        "status": "passed",
+        "startMs": 23978,
+        "endMs": 39623,
+        "durationMs": 15645
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 757,
+      "endMs": 9877,
+      "durationMs": 9120,
+      "data": {
+        "cueIndex": 1,
+        "text": "Cognotik Interview turns agent-generated architecture decisions into a focused interactive review with pros, cons, and recommended defaults.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 1
+    },
+    {
+      "kind": "screenshot",
+      "label": "01-decision-intro",
+      "startMs": 10360,
+      "endMs": 10476,
+      "data": {
+        "slug": "01-decision-intro",
+        "narrative": "Technical decision card with pros, cons, and recommendation",
+        "imageRelPath": "screenshots/01-01-decision-intro.png",
+        "index": 1
+      },
+      "id": 2,
+      "durationMs": 116
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 10476,
+      "endMs": 16396,
+      "durationMs": 5920,
+      "data": {
+        "cueIndex": 2,
+        "text": "Toggle Blind Mode to hide agent recommendations and evaluate trade-offs without anchoring bias.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 3
+    },
+    {
+      "kind": "click",
+      "label": "👁 Blind Mode",
+      "startMs": 10477,
+      "endMs": 10560,
+      "point": {
+        "x": 809.8,
+        "y": 108.2,
+        "normX": 0.5623,
+        "normY": 0.1082
+      },
+      "box": {
+        "x": 757.6,
+        "y": 93.2,
+        "width": 104.4,
+        "height": 30,
+        "normX": 0.5261,
+        "normY": 0.0932,
+        "normWidth": 0.0725,
+        "normHeight": 0.03
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-sm",
+        "text": "👁 Blind Mode"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 4,
+      "durationMs": 83
+    },
+    {
+      "kind": "screenshot",
+      "label": "02-blind-mode",
+      "startMs": 16858,
+      "endMs": 16940,
+      "data": {
+        "slug": "02-blind-mode",
+        "narrative": "Blind Mode hides recommendation badges to prevent anchoring",
+        "imageRelPath": "screenshots/02-02-blind-mode.png",
+        "index": 2
+      },
+      "id": 5,
+      "durationMs": 82
+    },
+    {
+      "kind": "click",
+      "label": "🙈 Blind Mode On",
+      "startMs": 16940,
+      "endMs": 16990,
+      "point": {
+        "x": 797.7,
+        "y": 108.2,
+        "normX": 0.5539,
+        "normY": 0.1082
+      },
+      "box": {
+        "x": 733.4,
+        "y": 93.2,
+        "width": 128.6,
+        "height": 30,
+        "normX": 0.5093,
+        "normY": 0.0932,
+        "normWidth": 0.0893,
+        "normHeight": 0.03
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-sm btn-accent",
+        "text": "🙈 Blind Mode On"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 6,
+      "durationMs": 50
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 16990,
+      "endMs": 23390,
+      "durationMs": 6400,
+      "data": {
+        "cueIndex": 3,
+        "text": "Select an alternative and attach per-option caveats so your agent knows exactly why you deviated.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 7
+    },
+    {
+      "kind": "click",
+      "label": "B Eventual Consistency + Idempotent Sagas Maximum local write availability; requ",
+      "startMs": 16990,
+      "endMs": 17066,
+      "point": {
+        "x": 696,
+        "y": 648.2,
+        "normX": 0.4833,
+        "normY": 0.6482
+      },
+      "box": {
+        "x": 342.4,
+        "y": 594.1,
+        "width": 707.2,
+        "height": 108.3,
+        "normX": 0.2378,
+        "normY": 0.5941,
+        "normWidth": 0.4911,
+        "normHeight": 0.1083
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "radio",
+        "text": "B Eventual Consistency + Idempotent Sagas Maximum local write availability; requ"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 8,
+      "durationMs": 76
+    },
+    {
+      "kind": "click",
+      "label": "Comment on Strong ACID (Serializable / Snapshot)",
+      "startMs": 17066,
+      "endMs": 17130,
+      "point": {
+        "x": 1079.6,
+        "y": 470.8,
+        "normX": 0.7497,
+        "normY": 0.4708
+      },
+      "box": {
+        "x": 1061.6,
+        "y": 452.8,
+        "width": 36,
+        "height": 36,
+        "normX": 0.7372,
+        "normY": 0.4528,
+        "normWidth": 0.025,
+        "normHeight": 0.036
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-comment-toggle",
+        "ariaLabel": "Comment on Strong ACID (Serializable / Snapshot)",
+        "text": "💬"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 9,
+      "durationMs": 64
+    },
+    {
+      "kind": "type",
+      "label": "Comment for Strong ACID (Serializable / Snapshot)",
+      "startMs": 17131,
+      "endMs": 17164,
+      "point": {
+        "x": 720.5,
+        "y": 592.5,
+        "normX": 0.5003,
+        "normY": 0.5925
+      },
+      "box": {
+        "x": 377.6,
+        "y": 569.7,
+        "width": 685.8,
+        "height": 45.6,
+        "normX": 0.2622,
+        "normY": 0.5697,
+        "normWidth": 0.4762,
+        "normHeight": 0.0456
+      },
+      "target": {
+        "tag": "input",
+        "className": "input-field",
+        "ariaLabel": "Comment for Strong ACID (Serializable / Snapshot)"
+      },
+      "data": {
+        "text": "40-80ms cross-region RTT breaks our p99 checkout SLA."
+      },
+      "id": 10,
+      "durationMs": 33
+    },
+    {
+      "kind": "screenshot",
+      "label": "03-option-comment",
+      "startMs": 23858,
+      "endMs": 23977,
+      "data": {
+        "slug": "03-option-comment",
+        "narrative": "Selected alternative with inline per-option caveat",
+        "imageRelPath": "screenshots/03-03-option-comment.png",
+        "index": 3
+      },
+      "id": 11,
+      "durationMs": 119
+    },
+    {
+      "kind": "click",
+      "label": "Next →",
+      "startMs": 23978,
+      "endMs": 24041,
+      "point": {
+        "x": 1111.4,
+        "y": 968.4,
+        "normX": 0.7718,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1072.8,
+        "y": 946.4,
+        "width": 77.2,
+        "height": 44,
+        "normX": 0.745,
+        "normY": 0.9464,
+        "normWidth": 0.0536,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Next →"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 12,
+      "durationMs": 63
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 24041,
+      "endMs": 31161,
+      "durationMs": 7120,
+      "data": {
+        "cueIndex": 4,
+        "text": "Multi-select questions support non-exclusive capabilities alongside exclusive reset choices like None of the above.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 13
+    },
+    {
+      "kind": "click",
+      "label": "A Point-in-time recovery (PITR) ★ Recommended Why: Required for SOC2 incident re",
+      "startMs": 24042,
+      "endMs": 24094,
+      "point": {
+        "x": 696,
+        "y": 455.8,
+        "normX": 0.4833,
+        "normY": 0.4558
+      },
+      "box": {
+        "x": 342.4,
+        "y": 431.2,
+        "width": 707.2,
+        "height": 49.3,
+        "normX": 0.2378,
+        "normY": 0.4312,
+        "normWidth": 0.4911,
+        "normHeight": 0.0493
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "checkbox",
+        "text": "A Point-in-time recovery (PITR) ★ Recommended Why: Required for SOC2 incident re"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 14,
+      "durationMs": 52
+    },
+    {
+      "kind": "click",
+      "label": "B Change Data Capture (CDC) stream Feeds search index and analytics warehouse.",
+      "startMs": 24094,
+      "endMs": 24155,
+      "point": {
+        "x": 696,
+        "y": 541.9,
+        "normX": 0.4833,
+        "normY": 0.5419
+      },
+      "box": {
+        "x": 342.4,
+        "y": 517.6,
+        "width": 707.2,
+        "height": 48.6,
+        "normX": 0.2378,
+        "normY": 0.5176,
+        "normWidth": 0.4911,
+        "normHeight": 0.0486
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "checkbox",
+        "text": "B Change Data Capture (CDC) stream Feeds search index and analytics warehouse."
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 15,
+      "durationMs": 61
+    },
+    {
+      "kind": "screenshot",
+      "label": "04-multi-select",
+      "startMs": 31631,
+      "endMs": 31741,
+      "data": {
+        "slug": "04-multi-select",
+        "narrative": "Non-exclusive multi-select operational capabilities",
+        "imageRelPath": "screenshots/04-04-multi-select.png",
+        "index": 4
+      },
+      "id": 16,
+      "durationMs": 110
+    },
+    {
+      "kind": "click",
+      "label": "Next →",
+      "startMs": 31741,
+      "endMs": 31793,
+      "point": {
+        "x": 1111.4,
+        "y": 968.4,
+        "normX": 0.7718,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1072.8,
+        "y": 946.4,
+        "width": 77.2,
+        "height": 44,
+        "normX": 0.745,
+        "normY": 0.9464,
+        "normWidth": 0.0536,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Next →"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 17,
+      "durationMs": 52
+    },
+    {
+      "kind": "click",
+      "label": "Finish & Export ✓",
+      "startMs": 31793,
+      "endMs": 31873,
+      "point": {
+        "x": 1076.7,
+        "y": 968.4,
+        "normX": 0.7477,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1003.4,
+        "y": 946.4,
+        "width": 146.6,
+        "height": 44,
+        "normX": 0.6968,
+        "normY": 0.9464,
+        "normWidth": 0.1018,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Finish & Export ✓"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 18,
+      "durationMs": 80
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 31886,
+      "endMs": 39006,
+      "durationMs": 7120,
+      "data": {
+        "cueIndex": 5,
+        "text": "On completion, Cognotik Interview exports an ADR-ready Markdown record highlighting every deviation and rationale.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 19
+    },
+    {
+      "kind": "screenshot",
+      "label": "05-adr-export",
+      "startMs": 39478,
+      "endMs": 39623,
+      "data": {
+        "slug": "05-adr-export",
+        "narrative": "Ready-to-paste ADR Markdown with deviations and caveats",
+        "imageRelPath": "screenshots/05-05-adr-export.png",
+        "index": 5
+      },
+      "id": 20,
+      "durationMs": 145
+    }
+  ]
+}

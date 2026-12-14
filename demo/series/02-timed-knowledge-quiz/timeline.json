@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-timed-knowledge-quiz",
+  "title": "Timed Knowledge Quiz & Grading",
+  "projectName": "Cognotik Interview",
+  "generatedAt": "2026-12-14T15:51:57.159Z",
+  "clockOriginEpochMs": 1797263485208,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 30520,
+    "rawVideoDurationMs": 30000
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 30520,
+      "durationMs": 30520,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Timed Knowledge Quiz & Grading",
+        "status": "running",
+        "startMs": 0,
+        "endMs": 0,
+        "durationMs": 0
+      },
+      {
+        "title": "Load Timed Quiz Sample",
+        "status": "passed",
+        "startMs": 632,
+        "endMs": 7348,
+        "durationMs": 6716
+      },
+      {
+        "title": "Answer with Immediate Explanation",
+        "status": "passed",
+        "startMs": 7348,
+        "endMs": 14451,
+        "durationMs": 7103
+      },
+      {
+        "title": "Complete Multi-Select & View Scorecard",
+        "status": "passed",
+        "startMs": 14451,
+        "endMs": 28146,
+        "durationMs": 13695
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 632,
+      "endMs": 6792,
+      "durationMs": 6160,
+      "data": {
+        "cueIndex": 1,
+        "text": "Load the built-in Web Platform quiz to rehearse technical knowledge with live per-question countdown timers.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 1
+    },
+    {
+      "kind": "click",
+      "label": "open-loader-btn",
+      "startMs": 632,
+      "endMs": 731,
+      "point": {
+        "x": 316.6,
+        "y": 26.8,
+        "normX": 0.2199,
+        "normY": 0.0268
+      },
+      "box": {
+        "x": 261,
+        "y": 11.8,
+        "width": 111.2,
+        "height": 30,
+        "normX": 0.1813,
+        "normY": 0.0118,
+        "normWidth": 0.0772,
+        "normHeight": 0.03
+      },
+      "target": {
+        "tag": "button",
+        "id": "open-loader-btn",
+        "className": "btn btn-sm",
+        "text": "Load / Samples"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 2,
+      "durationMs": 99
+    },
+    {
+      "kind": "click",
+      "label": "QUIZ Web Platform & Browser Internals Quiz Timed Knowledge Rehearsal",
+      "startMs": 731,
+      "endMs": 853,
+      "point": {
+        "x": 872.5,
+        "y": 280.9,
+        "normX": 0.6059,
+        "normY": 0.2809
+      },
+      "box": {
+        "x": 726,
+        "y": 213.6,
+        "width": 293,
+        "height": 134.4,
+        "normX": 0.5042,
+        "normY": 0.2136,
+        "normWidth": 0.2035,
+        "normHeight": 0.1344
+      },
+      "target": {
+        "tag": "button",
+        "className": "sample-card",
+        "text": "QUIZ Web Platform & Browser Internals Quiz Timed Knowledge Rehearsal"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 3,
+      "durationMs": 122
+    },
+    {
+      "kind": "screenshot",
+      "label": "01-quiz-start",
+      "startMs": 7263,
+      "endMs": 7348,
+      "data": {
+        "slug": "01-quiz-start",
+        "narrative": "Timed quiz question with live countdown badge",
+        "imageRelPath": "screenshots/01-01-quiz-start.png",
+        "index": 1
+      },
+      "id": 4,
+      "durationMs": 85
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 7348,
+      "endMs": 13908,
+      "durationMs": 6560,
+      "data": {
+        "cueIndex": 2,
+        "text": "Selecting an answer in quiz mode can reveal immediate explanations while tracking response time and revisions.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 5
+    },
+    {
+      "kind": "click",
+      "label": "B transform and opacity",
+      "startMs": 7348,
+      "endMs": 7403,
+      "point": {
+        "x": 696,
+        "y": 484.8,
+        "normX": 0.4833,
+        "normY": 0.4848
+      },
+      "box": {
+        "x": 342.4,
+        "y": 472.3,
+        "width": 707.2,
+        "height": 25,
+        "normX": 0.2378,
+        "normY": 0.4723,
+        "normWidth": 0.4911,
+        "normHeight": 0.025
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "radio",
+        "text": "B transform and opacity"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 6,
+      "durationMs": 55
+    },
+    {
+      "kind": "screenshot",
+      "label": "02-immediate-explanation",
+      "startMs": 14373,
+      "endMs": 14451,
+      "data": {
+        "slug": "02-immediate-explanation",
+        "narrative": "Immediate explanation shown after selecting the right answer",
+        "imageRelPath": "screenshots/02-02-immediate-explanation.png",
+        "index": 2
+      },
+      "id": 7,
+      "durationMs": 78
+    },
+    {
+      "kind": "click",
+      "label": "Next →",
+      "startMs": 14451,
+      "endMs": 14492,
+      "point": {
+        "x": 1111.4,
+        "y": 968.4,
+        "normX": 0.7718,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1072.8,
+        "y": 946.4,
+        "width": 77.2,
+        "height": 44,
+        "normX": 0.745,
+        "normY": 0.9464,
+        "normWidth": 0.0536,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Next →"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 8,
+      "durationMs": 41
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 14492,
+      "endMs": 20412,
+      "durationMs": 5920,
+      "data": {
+        "cueIndex": 3,
+        "text": "Multi-select quiz questions enforce maximum selection bounds and grade exact option sets.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 9
+    },
+    {
+      "kind": "click",
+      "label": "A The fragment is never sent to the HTTP server in requests",
+      "startMs": 14492,
+      "endMs": 14547,
+      "point": {
+        "x": 696,
+        "y": 411.6,
+        "normX": 0.4833,
+        "normY": 0.4116
+      },
+      "box": {
+        "x": 342.4,
+        "y": 399.1,
+        "width": 707.2,
+        "height": 25,
+        "normX": 0.2378,
+        "normY": 0.3991,
+        "normWidth": 0.4911,
+        "normHeight": 0.025
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "checkbox",
+        "text": "A The fragment is never sent to the HTTP server in requests"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 10,
+      "durationMs": 55
+    },
+    {
+      "kind": "click",
+      "label": "C Fragments can carry compressed client-side state safely offline",
+      "startMs": 14547,
+      "endMs": 14590,
+      "point": {
+        "x": 696,
+        "y": 557.9,
+        "normX": 0.4833,
+        "normY": 0.5579
+      },
+      "box": {
+        "x": 342.4,
+        "y": 545.4,
+        "width": 707.2,
+        "height": 25,
+        "normX": 0.2378,
+        "normY": 0.5454,
+        "normWidth": 0.4911,
+        "normHeight": 0.025
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "checkbox",
+        "text": "C Fragments can carry compressed client-side state safely offline"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 11,
+      "durationMs": 43
+    },
+    {
+      "kind": "screenshot",
+      "label": "03-quiz-multi",
+      "startMs": 20877,
+      "endMs": 20970,
+      "data": {
+        "slug": "03-quiz-multi",
+        "narrative": "Multi-select question with max 2 selections",
+        "imageRelPath": "screenshots/03-03-quiz-multi.png",
+        "index": 3
+      },
+      "id": 12,
+      "durationMs": 93
+    },
+    {
+      "kind": "click",
+      "label": "Next →",
+      "startMs": 20970,
+      "endMs": 21027,
+      "point": {
+        "x": 1111.4,
+        "y": 968.4,
+        "normX": 0.7718,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1072.8,
+        "y": 946.4,
+        "width": 77.2,
+        "height": 44,
+        "normX": 0.745,
+        "normY": 0.9464,
+        "normWidth": 0.0536,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Next →"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 13,
+      "durationMs": 57
+    },
+    {
+      "kind": "click",
+      "label": "A It is monotonic and unaffected by NTP/system clock adjustments",
+      "startMs": 21027,
+      "endMs": 21076,
+      "point": {
+        "x": 696,
+        "y": 411.6,
+        "normX": 0.4833,
+        "normY": 0.4116
+      },
+      "box": {
+        "x": 342.4,
+        "y": 399.1,
+        "width": 707.2,
+        "height": 25,
+        "normX": 0.2378,
+        "normY": 0.3991,
+        "normWidth": 0.4911,
+        "normHeight": 0.025
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "radio",
+        "text": "A It is monotonic and unaffected by NTP/system clock adjustments"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 14,
+      "durationMs": 49
+    },
+    {
+      "kind": "click",
+      "label": "Finish & Export ✓",
+      "startMs": 21076,
+      "endMs": 21138,
+      "point": {
+        "x": 1076.7,
+        "y": 968.4,
+        "normX": 0.7477,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1003.4,
+        "y": 946.4,
+        "width": 146.6,
+        "height": 44,
+        "normX": 0.6968,
+        "normY": 0.9464,
+        "normWidth": 0.1018,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Finish & Export ✓"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 15,
+      "durationMs": 62
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 21145,
+      "endMs": 27545,
+      "durationMs": 6400,
+      "data": {
+        "cueIndex": 4,
+        "text": "At the end, review your graded percentage score and copy the full timed JSON or Markdown breakdown.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 16
+    },
+    {
+      "kind": "screenshot",
+      "label": "04-quiz-scorecard",
+      "startMs": 28013,
+      "endMs": 28145,
+      "data": {
+        "slug": "04-quiz-scorecard",
+        "narrative": "100% graded quiz scorecard and export preview",
+        "imageRelPath": "screenshots/04-04-quiz-scorecard.png",
+        "index": 4
+      },
+      "id": 17,
+      "durationMs": 132
+    }
+  ]
+}

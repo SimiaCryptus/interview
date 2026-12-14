@@ -1,0 +1,16 @@
+1
+00:00:00,632 --> 00:00:06,792
+Load the built-in Web Platform quiz to rehearse technical knowledge with live per-question countdown timers.
+
+2
+00:00:07,348 --> 00:00:13,908
+Selecting an answer in quiz mode can reveal immediate explanations while tracking response time and revisions.
+
+3
+00:00:14,492 --> 00:00:20,412
+Multi-select quiz questions enforce maximum selection bounds and grade exact option sets.
+
+4
+00:00:21,145 --> 00:00:27,545
+At the end, review your graded percentage score and copy the full timed JSON or Markdown breakdown.
+

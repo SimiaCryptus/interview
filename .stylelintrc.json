@@ -1,0 +1,9 @@
+{
+  "extends": ["stylelint-config-standard", "stylelint-prettier/recommended"],
+  "ignoreFiles": ["styles/themes.css", "dist/**", "demo/**", "e2e/**"],
+  "rules": {
+    "no-descending-specificity": null,
+    "custom-property-empty-line-before": null,
+    "media-feature-range-notation": null
+  }
+}

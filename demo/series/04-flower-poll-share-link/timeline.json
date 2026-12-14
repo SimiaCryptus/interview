@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "slug": "04-flower-poll-share-link",
+  "title": "Botanical Personality Poll & Shareable Link",
+  "projectName": "Cognotik Interview",
+  "generatedAt": "2026-12-14T15:53:11.422Z",
+  "clockOriginEpochMs": 1797263566691,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 23120,
+    "rawVideoDurationMs": 22600
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 23120,
+      "durationMs": 23120,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Botanical Personality Poll & Shareable Link",
+        "status": "running",
+        "startMs": 0,
+        "endMs": 0,
+        "durationMs": 0
+      },
+      {
+        "title": "Load Flower Personality Poll",
+        "status": "passed",
+        "startMs": 612,
+        "endMs": 6440,
+        "durationMs": 5828
+      },
+      {
+        "title": "Complete Weighted Poll Questions",
+        "status": "passed",
+        "startMs": 6440,
+        "endMs": 12820,
+        "durationMs": 6380
+      },
+      {
+        "title": "Inspect Winning Archetype Result",
+        "status": "passed",
+        "startMs": 12820,
+        "endMs": 20719,
+        "durationMs": 7899
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 612,
+      "endMs": 5892,
+      "durationMs": 5280,
+      "data": {
+        "cueIndex": 1,
+        "text": "Cognotik Interview also powers lightweight entertainment polls with weighted trait scoring.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 1
+    },
+    {
+      "kind": "click",
+      "label": "open-loader-btn",
+      "startMs": 612,
+      "endMs": 691,
+      "point": {
+        "x": 316.6,
+        "y": 26.8,
+        "normX": 0.2199,
+        "normY": 0.0268
+      },
+      "box": {
+        "x": 261,
+        "y": 11.8,
+        "width": 111.2,
+        "height": 30,
+        "normX": 0.1813,
+        "normY": 0.0118,
+        "normWidth": 0.0772,
+        "normHeight": 0.03
+      },
+      "target": {
+        "tag": "button",
+        "id": "open-loader-btn",
+        "className": "btn btn-sm",
+        "text": "Load / Samples"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 2,
+      "durationMs": 79
+    },
+    {
+      "kind": "click",
+      "label": "POLL What Type of Flower Are You? Botanical Personality Poll",
+      "startMs": 692,
+      "endMs": 809,
+      "point": {
+        "x": 872.5,
+        "y": 427.3,
+        "normX": 0.6059,
+        "normY": 0.4273
+      },
+      "box": {
+        "x": 726,
+        "y": 360.1,
+        "width": 293,
+        "height": 134.4,
+        "normX": 0.5042,
+        "normY": 0.3601,
+        "normWidth": 0.2035,
+        "normHeight": 0.1344
+      },
+      "target": {
+        "tag": "button",
+        "className": "sample-card",
+        "text": "POLL What Type of Flower Are You? Botanical Personality Poll"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 3,
+      "durationMs": 117
+    },
+    {
+      "kind": "screenshot",
+      "label": "01-poll-start",
+      "startMs": 6362,
+      "endMs": 6440,
+      "data": {
+        "slug": "01-poll-start",
+        "narrative": "Botanical personality poll first question",
+        "imageRelPath": "screenshots/01-01-poll-start.png",
+        "index": 1
+      },
+      "id": 4,
+      "durationMs": 78
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 6440,
+      "endMs": 12360,
+      "durationMs": 5920,
+      "data": {
+        "cueIndex": 2,
+        "text": "Each option contributes weights to multiple botanical archetypes while auto-saving your progress locally.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 5
+    },
+    {
+      "kind": "click",
+      "label": "B Deep focus on a creative side-project with lo-fi music",
+      "startMs": 6441,
+      "endMs": 6499,
+      "point": {
+        "x": 696,
+        "y": 437.1,
+        "normX": 0.4833,
+        "normY": 0.4371
+      },
+      "box": {
+        "x": 342.4,
+        "y": 424.6,
+        "width": 707.2,
+        "height": 25,
+        "normX": 0.2378,
+        "normY": 0.4246,
+        "normWidth": 0.4911,
+        "normHeight": 0.025
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "radio",
+        "text": "B Deep focus on a creative side-project with lo-fi music"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 6,
+      "durationMs": 58
+    },
+    {
+      "kind": "click",
+      "label": "Next →",
+      "startMs": 6499,
+      "endMs": 6538,
+      "point": {
+        "x": 1111.4,
+        "y": 968.4,
+        "normX": 0.7718,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1072.8,
+        "y": 946.4,
+        "width": 77.2,
+        "height": 44,
+        "normX": 0.745,
+        "normY": 0.9464,
+        "normWidth": 0.0536,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Next →"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 7,
+      "durationMs": 39
+    },
+    {
+      "kind": "click",
+      "label": "B Trace the exact root cause quietly until it clicks",
+      "startMs": 6538,
+      "endMs": 6593,
+      "point": {
+        "x": 696,
+        "y": 437.1,
+        "normX": 0.4833,
+        "normY": 0.4371
+      },
+      "box": {
+        "x": 342.4,
+        "y": 424.6,
+        "width": 707.2,
+        "height": 25,
+        "normX": 0.2378,
+        "normY": 0.4246,
+        "normWidth": 0.4911,
+        "normHeight": 0.025
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "radio",
+        "text": "B Trace the exact root cause quietly until it clicks"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 8,
+      "durationMs": 55
+    },
+    {
+      "kind": "click",
+      "label": "Next →",
+      "startMs": 6593,
+      "endMs": 6637,
+      "point": {
+        "x": 1111.4,
+        "y": 968.4,
+        "normX": 0.7718,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1072.8,
+        "y": 946.4,
+        "width": 77.2,
+        "height": 44,
+        "normX": 0.745,
+        "normY": 0.9464,
+        "normWidth": 0.0536,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Next →"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 9,
+      "durationMs": 44
+    },
+    {
+      "kind": "click",
+      "label": "B Dark minimalist desk, crisp typography, zero clutter",
+      "startMs": 6637,
+      "endMs": 6692,
+      "point": {
+        "x": 696,
+        "y": 437.1,
+        "normX": 0.4833,
+        "normY": 0.4371
+      },
+      "box": {
+        "x": 342.4,
+        "y": 424.6,
+        "width": 707.2,
+        "height": 25,
+        "normX": 0.2378,
+        "normY": 0.4246,
+        "normWidth": 0.4911,
+        "normHeight": 0.025
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "radio",
+        "text": "B Dark minimalist desk, crisp typography, zero clutter"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 10,
+      "durationMs": 55
+    },
+    {
+      "kind": "click",
+      "label": "Next →",
+      "startMs": 6692,
+      "endMs": 6740,
+      "point": {
+        "x": 1111.4,
+        "y": 968.4,
+        "normX": 0.7718,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1072.8,
+        "y": 946.4,
+        "width": 77.2,
+        "height": 44,
+        "normX": 0.745,
+        "normY": 0.9464,
+        "normWidth": 0.0536,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Next →"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 11,
+      "durationMs": 48
+    },
+    {
+      "kind": "click",
+      "label": "B Meticulous & Reflective",
+      "startMs": 6740,
+      "endMs": 6791,
+      "point": {
+        "x": 696,
+        "y": 437.1,
+        "normX": 0.4833,
+        "normY": 0.4371
+      },
+      "box": {
+        "x": 342.4,
+        "y": 424.6,
+        "width": 707.2,
+        "height": 25,
+        "normX": 0.2378,
+        "normY": 0.4246,
+        "normWidth": 0.4911,
+        "normHeight": 0.025
+      },
+      "target": {
+        "tag": "button",
+        "className": "option-select-btn",
+        "role": "checkbox",
+        "text": "B Meticulous & Reflective"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 12,
+      "durationMs": 51
+    },
+    {
+      "kind": "click",
+      "label": "Finish & Export ✓",
+      "startMs": 6791,
+      "endMs": 6855,
+      "point": {
+        "x": 1076.7,
+        "y": 968.4,
+        "normX": 0.7477,
+        "normY": 0.9684
+      },
+      "box": {
+        "x": 1003.4,
+        "y": 946.4,
+        "width": 146.6,
+        "height": 44,
+        "normX": 0.6968,
+        "normY": 0.9464,
+        "normWidth": 0.1018,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "btn btn-primary",
+        "text": "Finish & Export ✓"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 13,
+      "durationMs": 64
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 12829,
+      "endMs": 20109,
+      "durationMs": 7280,
+      "data": {
+        "cueIndex": 3,
+        "text": "When finished, the scoring engine deterministically ranks your archetype and lets you share the poll via a compressed URL hash.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 14
+    },
+    {
+      "kind": "screenshot",
+      "label": "02-poll-result",
+      "startMs": 20581,
+      "endMs": 20719,
+      "data": {
+        "slug": "02-poll-result",
+        "narrative": "Midnight Orchid archetype result card and shareable summary",
+        "imageRelPath": "screenshots/02-02-poll-result.png",
+        "index": 2
+      },
+      "id": 15,
+      "durationMs": 138
+    }
+  ]
+}

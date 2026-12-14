@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0d14" />
+    <meta
+      name="description"
+      content="Local-first, offline-capable interactive questionnaire, quiz, decision, and voice interview workbench for Agent-Human-Agent workflows."
+    />
+    <title>Cognotik Interview</title>
+    <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./public/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./public/apple-touch-icon.png" />
+    <link rel="manifest" href="./public/manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles/themes.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/interview.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <a class="brand-link" href="./" aria-label="Cognotik Interview Home">
+          <img src="./public/favicon.svg" alt="Cognotik Interview emblem" />
+          <span>Interview</span>
+        </a>
+        <a
+          class="portal-link"
+          href="https://tools.cognotik.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="All Cognotik Tools"
+        >
+          Cognotik Tools ↗
+        </a>
+        <button id="open-loader-btn" type="button" class="btn btn-sm">Load / Samples</button>
+        <button id="open-sessions-btn" type="button" class="btn btn-sm">
+          Sessions (<span id="sessions-count">0</span>)
+        </button>
+      </div>
+      <div class="topbar-right">
+        <span id="offline-pill" class="offline-pill hidden">Offline</span>
+        <select id="theme-select" class="theme-select" aria-label="Color theme"></select>
+        <details class="docs-menu">
+          <summary class="btn btn-sm">Docs ▾</summary>
+          <div class="docs-dropdown">
+            <a href="./docs.html?doc=onboarding">Agent Onboarding &amp; Prompt</a>
+            <a href="./docs.html?doc=cli">Node.js CLI Runner</a>
+            <a href="./docs.html?doc=format">Question &amp; Response Schema</a>
+            <a href="./docs.html?doc=model">Domain Model &amp; Timing</a>
+            <a href="./docs.html?doc=embedding">Embedding Guide</a>
+            <a href="./docs.html?doc=architecture">Architecture Overview</a>
+            <a href="./cognotik-interview.mjs" download="cognotik-interview.mjs">
+              ⬇ Download CLI (.mjs)
+            </a>
+            <a href="./examples/embed.html" target="_blank" rel="noopener noreferrer">
+              Live Embed Demo
+            </a>
+            <button id="open-shortcuts-btn" type="button">Keyboard Shortcuts (?)</button>
+          </div>
+        </details>
+        <button id="install-pwa-btn" type="button" class="btn btn-sm btn-primary hidden">
+          Install App
+        </button>
+        <button id="open-about-btn" type="button" class="btn btn-sm" aria-label="About">
+          About
+        </button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <div id="banner-region" aria-live="polite"></div>
+      <div id="interview-mount"></div>
+    </main>
+
+    <div id="toast-region" class="toast-region" aria-live="polite"></div>
+
+    <!-- Load / Samples / Import / Share Modal -->
+    <dialog id="loader-modal" class="modal" aria-labelledby="loader-title">
+      <div class="modal-header">
+        <h2 id="loader-title">Load Interview or Sample</h2>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal aria-label="Close">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <strong>Built-in Samples (5 Modes)</strong>
+        <div id="sample-grid" class="sample-grid"></div>
+        <hr style="margin: 1rem 0; border-color: var(--color-border)" />
+        <strong>Paste Agent JSON or Markdown (`.interview.json` / `.interview.md`)</strong>
+        <p class="muted" style="margin: 0.25rem 0 0.5rem; font-size: 0.85rem">
+          Or drag-and-drop a file anywhere on the page.
+        </p>
+        <textarea
+          id="import-paste"
+          class="textarea-field"
+          placeholder="Paste .interview.json or .interview.md here..."
+        ></textarea>
+        <pre id="import-errors" class="export-preview hidden" style="min-height: 60px"></pre>
+        <div class="export-actions">
+          <button id="import-submit-btn" type="button" class="btn btn-primary btn-sm">
+            Load Pasted Input
+          </button>
+          <label class="btn btn-sm">
+            Open File…
+            <input
+              id="import-file"
+              type="file"
+              accept=".json,.md,.txt,application/json,text/markdown"
+              class="sr-only"
+            />
+          </label>
+          <button id="copy-share-q-btn" type="button" class="btn btn-sm">
+            🔗 Copy Shareable #q= Link
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Saved Sessions Modal -->
+    <dialog id="sessions-modal" class="modal" aria-labelledby="sessions-title">
+      <div class="modal-header">
+        <h2 id="sessions-title">Saved Local Sessions</h2>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal aria-label="Close">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="sessions-list"></div>
+      </div>
+    </dialog>
+
+    <!-- Question Map Modal -->
+    <dialog id="qmap-modal" class="modal" aria-labelledby="qmap-title">
+      <div class="modal-header">
+        <h2 id="qmap-title">Jump to Question</h2>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal aria-label="Close">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="qmap-grid" class="qmap-grid"></div>
+      </div>
+    </dialog>
+
+    <!-- Keyboard Shortcuts Modal -->
+    <dialog id="shortcuts-modal" class="modal" aria-labelledby="shortcuts-title">
+      <div class="modal-header">
+        <h2 id="shortcuts-title">Keyboard Shortcuts</h2>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal aria-label="Close">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li><strong>1–9 / A–I</strong>: Select or toggle option</li>
+          <li><strong>→ / ←</strong>: Next / previous question</li>
+          <li><strong>C</strong>: Open question note / comment</li>
+          <li><strong>R</strong>: Read active question aloud (TTS)</li>
+          <li><strong>F</strong>: Flag question for review</li>
+          <li><strong>?</strong>: Show this shortcuts dialog</li>
+        </ul>
+      </div>
+    </dialog>
+
+    <!-- Standard Cognotik About Modal -->
+    <dialog id="about-modal" class="modal" aria-labelledby="about-title">
+      <div class="modal-header">
+        <h2 id="about-title">About Cognotik Interview</h2>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal aria-label="Close">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem">
+          <img src="./logo.svg" alt="Cognotik Interview logo" width="48" height="48" />
+          <div>
+            <strong>Cognotik Interview v1.0.0</strong>
+            <div class="muted" style="font-size: 0.85rem">Apache-2.0 · SimiaCryptus</div>
+          </div>
+        </div>
+        <p>
+          Local-first interactive questionnaire, quiz, decision, and voice interview workbench for
+          Agent → Human → Agent workflows.
+        </p>
+        <p class="muted" style="font-size: 0.85rem">
+          <strong>Privacy:</strong> Runs 100% locally in your browser; responses stay in local
+          storage and are never uploaded. Optional browser Speech Recognition may use your OS
+          dictation service.
+        </p>
+        <div class="export-actions">
+          <a
+            class="btn btn-sm"
+            href="https://tools.cognotik.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Cognotik Tools Portal
+          </a>
+          <a
+            class="btn btn-sm"
+            href="https://tools.cognotik.com/companion/interview/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Companion Page
+          </a>
+          <a
+            class="btn btn-sm"
+            href="./docs.html?doc=onboarding"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Documentation
+          </a>
+          <a class="btn btn-sm" href="./cognotik-interview.mjs" download="cognotik-interview.mjs">
+            Download CLI (.mjs)
+          </a>
+          <a
+            class="btn btn-sm"
+            href="https://github.com/SimiaCryptus/interview"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub Source
+          </a>
+          <a
+            class="btn btn-sm"
+            href="https://github.com/SimiaCryptus/interview/issues"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Report Issue
+          </a>
+        </div>
+        <hr style="margin: 0.9rem 0; border-color: var(--color-border)" />
+        <strong>Runtime & Diagnostics</strong>
+        <div class="export-actions" style="align-items: center">
+          <label for="about-log-level">Log Level:</label>
+          <select id="about-log-level" class="theme-select"></select>
+          <button id="copy-diagnostics-btn" type="button" class="btn btn-sm">
+            Copy Diagnostics
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

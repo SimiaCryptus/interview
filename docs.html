@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0d14" />
+    <title>Documentation — Cognotik Interview</title>
+    <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./public/favicon-32.png" />
+    <link rel="stylesheet" href="./styles/themes.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/docs.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <a class="brand-link" href="./" aria-label="Back to Cognotik Interview">
+          <img src="./public/favicon.svg" alt="Cognotik Interview emblem" />
+          <span>Interview Docs</span>
+        </a>
+        <a class="btn btn-sm" href="./">← Open App</a>
+        <a class="btn btn-sm" href="./cognotik-interview.mjs" download="cognotik-interview.mjs">
+          ⬇ Download CLI (.mjs)
+        </a>
+      </div>
+      <div class="topbar-right">
+        <select id="docs-theme-select" class="theme-select" aria-label="Color theme"></select>
+        <a
+          class="portal-link"
+          href="https://tools.cognotik.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Cognotik Tools ↗
+        </a>
+      </div>
+    </header>
+
+    <main class="docs-shell">
+      <nav id="docs-nav" class="docs-sidebar" aria-label="Documentation topics"></nav>
+      <article class="docs-article">
+        <div class="docs-article-bar">
+          <span id="doc-file-badge" class="badge badge-brand">docs/onboarding.md</span>
+          <a
+            id="raw-md-link"
+            class="btn btn-sm btn-ghost"
+            href="./docs/onboarding.md"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Raw Markdown ↗
+          </a>
+        </div>
+        <div id="doc-body" class="doc-body">Loading documentation…</div>
+      </article>
+    </main>
+
+    <script type="module" src="./src/docs-reader.js"></script>
+  </body>
+</html>

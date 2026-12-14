@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cognotik Interview — Live Embedding Demo</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 1.5rem;
+        font-family: system-ui, sans-serif;
+        background: #0d1117;
+        color: #e6edf3;
+      }
+
+      .host-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1.25rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid #30363d;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+        gap: 1.25rem;
+      }
+
+      .panel {
+        border: 1px solid #30363d;
+        border-radius: 12px;
+        padding: 1rem;
+        background: #161b22;
+      }
+
+      pre {
+        background: #0d1117;
+        padding: 0.75rem;
+        border-radius: 8px;
+        overflow-x: auto;
+        font-size: 0.8rem;
+        max-height: 220px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="host-header">
+      <div>
+        <h1 style="margin: 0; font-size: 1.25rem">Third-Party Host Page — Multi-Instance Embed</h1>
+        <p style="margin: 0.25rem 0 0; color: #8b949e; font-size: 0.9rem">
+          Two independent <code>&lt;cognotik-interview&gt;</code> Web Components on one plain HTML
+          page.
+        </p>
+      </div>
+      <div>
+        <label for="host-theme">Host Theme: </label>
+        <select id="host-theme">
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+          <option value="nordic">Nordic</option>
+          <option value="emerald">Emerald</option>
+          <option value="solarized">Solarized</option>
+        </select>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="panel">
+        <h2 style="margin-top: 0; font-size: 1rem">Instance 1 — Technical Decision</h2>
+        <cognotik-interview
+          id="widget-decision"
+          theme="dark"
+          styles-base="../styles"
+        ></cognotik-interview>
+        <h3 style="font-size: 0.85rem; margin-bottom: 0.35rem">Live Host Event State:</h3>
+        <pre id="out-decision">Interact above to inspect live response JSON…</pre>
+      </div>
+
+      <div class="panel">
+        <h2 style="margin-top: 0; font-size: 1rem">Instance 2 — Botanical Poll</h2>
+        <cognotik-interview
+          id="widget-poll"
+          theme="dark"
+          styles-base="../styles"
+        ></cognotik-interview>
+        <h3 style="font-size: 0.85rem; margin-bottom: 0.35rem">Live Host Event State:</h3>
+        <pre id="out-poll">Interact above to inspect live response JSON…</pre>
+      </div>
+    </div>
+
+    <script type="module">
+      import '../src/component/cognotik-interview.js';
+      import { SAMPLE_DECISION, SAMPLE_POLL } from '../src/samples/index.js';
+
+      const w1 = document.getElementById('widget-decision');
+      const w2 = document.getElementById('widget-poll');
+      const out1 = document.getElementById('out-decision');
+      const out2 = document.getElementById('out-poll');
+      const themeSel = document.getElementById('host-theme');
+
+      w1.questionnaire = SAMPLE_DECISION;
+      w2.questionnaire = SAMPLE_POLL;
+
+      w1.addEventListener('interview-change', () => {
+        out1.textContent = w1.exportJson({ compact: true });
+      });
+      w2.addEventListener('interview-change', () => {
+        out2.textContent = w2.exportJson({ compact: true });
+      });
+
+      themeSel.addEventListener('change', () => {
+        const val = themeSel.value;
+        w1.setAttribute('theme', val);
+        w2.setAttribute('theme', val);
+      });
+    </script>
+  </body>
+</html>

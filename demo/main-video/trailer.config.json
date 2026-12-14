@@ -1,0 +1,13 @@
+{
+  "title": "Cognotik Interview",
+  "subtitle": "Agent → Human → Agent Interactive Workbench",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "episodes": [
+    { "id": "ep01-decision", "label": "Technical Decisions & ADR Export" },
+    { "id": "ep02-quiz", "label": "Timed Knowledge Quiz" },
+    { "id": "ep03-prep", "label": "Voice-Driven Interview Prep" },
+    { "id": "ep04-poll", "label": "Personality Poll & Share Link" }
+  ]
+}

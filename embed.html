@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cognotik Interview (Embed)</title>
+    <link rel="stylesheet" href="./styles/themes.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/interview.css" />
+  </head>
+  <body>
+    <main class="workspace" style="padding: 0.75rem">
+      <div id="embed-mount"></div>
+    </main>
+    <script type="module">
+      import { decodePayloadJson, parseHashFragment, setLogLevel } from './src/core/index.js';
+      import { mountInterview } from './src/component/cognotik-interview.js';
+      import { BUILTIN_SAMPLES } from './src/samples/index.js';
+
+      setLogLevel('warn');
+      const params = new URLSearchParams(location.search);
+      const theme = params.get('theme') || '';
+      if (theme) document.documentElement.setAttribute('data-theme', theme);
+
+      const mountEl = document.getElementById('embed-mount');
+      const handle = mountInterview(mountEl, {
+        theme,
+        onChange: (session) => {
+          window.parent?.postMessage({ type: 'interview:change', session }, '*');
+        },
+        onComplete: (json, session) => {
+          window.parent?.postMessage(
+            { type: 'interview:complete', json, response: JSON.parse(json), session },
+            '*'
+          );
+        },
+      });
+
+      window.addEventListener('message', (ev) => {
+        const msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'interview:load' && msg.questionnaire) {
+          void handle.load(msg.questionnaire, msg.session ?? null);
+        } else if (msg.type === 'interview:theme') {
+          if (msg.theme) document.documentElement.setAttribute('data-theme', msg.theme);
+          else document.documentElement.removeAttribute('data-theme');
+          handle.setTheme(msg.theme || '');
+        }
+      });
+
+      const frag = parseHashFragment(location.hash);
+      if (frag?.kind === 'q' && frag.payload) {
+        decodePayloadJson(frag.payload).then((q) => handle.load(q));
+      } else if (params.get('sample')) {
+        const match = BUILTIN_SAMPLES.find((s) => s.id === params.get('sample'));
+        if (match) void handle.load(match);
+      }
+
+      window.parent?.postMessage({ type: 'interview:ready' }, '*');
+    </script>
+  </body>
+</html>

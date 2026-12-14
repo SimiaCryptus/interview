@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-timed-knowledge-quiz",
+  "title": "Timed Knowledge Quiz & Grading",
+  "projectName": "Cognotik Interview",
+  "generatedAt": "2026-12-14T15:51:57.160Z",
+  "stats": {
+    "sectionsTotal": 4,
+    "sectionsPassed": 3,
+    "sectionsFailed": 0,
+    "screenshots": 4
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 30.52,
+    "cueCount": 4
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Timed Knowledge Quiz & Grading",
+      "status": "running",
+      "entries": []
+    },
+    {
+      "title": "Load Timed Quiz Sample",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Timed quiz question with live countdown badge",
+          "imageRelPath": "screenshots/01-01-quiz-start.png",
+          "alt": "Timed quiz question with live countdown badge"
+        }
+      ]
+    },
+    {
+      "title": "Answer with Immediate Explanation",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Immediate explanation shown after selecting the right answer",
+          "imageRelPath": "screenshots/02-02-immediate-explanation.png",
+          "alt": "Immediate explanation shown after selecting the right answer"
+        }
+      ]
+    },
+    {
+      "title": "Complete Multi-Select & View Scorecard",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Multi-select question with max 2 selections",
+          "imageRelPath": "screenshots/03-03-quiz-multi.png",
+          "alt": "Multi-select question with max 2 selections"
+        },
+        {
+          "kind": "screenshot",
+          "text": "100% graded quiz scorecard and export preview",
+          "imageRelPath": "screenshots/04-04-quiz-scorecard.png",
+          "alt": "100% graded quiz scorecard and export preview"
+        }
+      ]
+    }
+  ]
+}

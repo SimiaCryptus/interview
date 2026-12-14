@@ -1,0 +1,26 @@
+{
+  "id": "interview",
+  "title": "Cognotik Interview",
+  "description": "Local-first interactive questionnaire, timed quiz, decision matrix, and voice interview workbench for Agent-Human-Agent workflows. Supports text & speech, option comments, real-time offline persistence, and JSON/Markdown/ADR export.",
+  "tags": [
+    "interview",
+    "questionnaire",
+    "quiz",
+    "speech",
+    "decisions",
+    "agent",
+    "web-component",
+    "pwa"
+  ],
+  "category": "tool",
+  "href": "https://interview.cognotik.com/",
+  "readme": "COGNOTIK.md",
+  "demo": "demo/series/index.html",
+  "thumbnail": "logo.svg",
+  "model": "model.js",
+  "author": "SimiaCryptus",
+  "license": "Apache-2.0",
+  "section": "tools",
+  "icon": "IV",
+  "launchLabel": "Open Cognotik Interview"
+}

@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.757 --> 00:00:09.877
+Cognotik Interview turns agent-generated architecture decisions into a focused interactive review with pros, cons, and recommended defaults.
+
+2
+00:00:10.476 --> 00:00:16.396
+Toggle Blind Mode to hide agent recommendations and evaluate trade-offs without anchoring bias.
+
+3
+00:00:16.990 --> 00:00:23.390
+Select an alternative and attach per-option caveats so your agent knows exactly why you deviated.
+
+4
+00:00:24.041 --> 00:00:31.161
+Multi-select questions support non-exclusive capabilities alongside exclusive reset choices like None of the above.
+
+5
+00:00:31.886 --> 00:00:39.006
+On completion, Cognotik Interview exports an ADR-ready Markdown record highlighting every deviation and rationale.
+

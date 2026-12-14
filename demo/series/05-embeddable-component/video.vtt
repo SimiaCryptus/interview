@@ -1,0 +1,14 @@
+WEBVTT
+
+1
+00:00:00.629 --> 00:00:07.669
+Cognotik Interview ships as a reusable Shadow DOM Web Component that embeds cleanly on any third-party page.
+
+2
+00:00:08.323 --> 00:00:15.763
+Two independent instances run side-by-side without state collisions, emitting live JSON events back to the host page.
+
+3
+00:00:16.386 --> 00:00:22.786
+Switching the host theme attribute synchronizes ThemeCAD tokens across every embedded instance instantly.
+

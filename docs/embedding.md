@@ -1,12 +1,50 @@
 # Cognotik Interview — Embedding Guide
 
-Cognotik Interview ships three host integration modes with zero external runtime dependencies and full multi-instance isolation.
+Cognotik Interview ships as a self-contained, zero-dependency browser library with full multi-instance isolation and Shadow DOM styling, plus a chromeless iframe option.
 
-## 1. Web Component (`<cognotik-interview>`)
+## 1. Single-File Bundled JS Library (Recommended)
+
+`npm run build` emits two self-contained bundles with all styles embedded inline (no `styles-base` attribute or extra CSS links required):
+
+- **`dist/cognotik-interview.esm.js`** — ES module (`https://interview.cognotik.com/cognotik-interview.esm.js`)
+- **`dist/cognotik-interview.iife.js`** — Classic `<script>` bundle exposing `window.CognotikInterview` (works offline and on `file://` URLs with no local server)
+
+### Declarative Web Component (`<cognotik-interview>`)
+
+Embed a quiz or questionnaire directly in HTML with an inline `<script type="application/json">` (or `type="text/markdown"`) payload, or load one via `src="..."`:
 
 ```html
-<script type="module" src="./src/component/cognotik-interview.js"></script>
-<cognotik-interview id="widget" theme="dark" styles-base="./styles"></cognotik-interview>
+<script type="module" src="https://interview.cognotik.com/cognotik-interview.esm.js"></script>
+
+<cognotik-interview id="quiz" theme="dark">
+  <script type="application/json">
+    {
+      "schemaVersion": "1.0",
+      "title": "Quick Check",
+      "mode": "quiz",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "prompt": "Which protocol does HTTPS run over?",
+          "required": true,
+          "options": [
+            { "id": "tls", "label": "TLS" },
+            { "id": "ftp", "label": "FTP" }
+          ],
+          "answerKey": { "correctOptionIds": ["tls"], "points": 1 }
+        }
+      ]
+    }
+  </script>
+</cognotik-interview>
+```
+
+Or assign `.questionnaire` programmatically:
+
+```html
+<script type="module" src="https://interview.cognotik.com/cognotik-interview.esm.js"></script>
+<cognotik-interview id="widget" theme="dark"></cognotik-interview>
 <script type="module">
   const el = document.getElementById('widget');
   el.questionnaire = myQuestionnaire;
@@ -18,23 +56,25 @@ Cognotik Interview ships three host integration modes with zero external runtime
 
 ### Attributes & Events
 
-| Attribute / Event    | Type         | Description                                                                   |
-| :------------------- | :----------- | :---------------------------------------------------------------------------- |
-| `theme`              | attribute    | ThemeCAD theme name (`dark`, `light`, `nordic`, `emerald`, `solarized`, etc.) |
-| `readonly`           | boolean attr | Locks inputs for review-only rendering                                        |
-| `styles-base`        | attribute    | Relative path to `styles/` directory (default `../styles`)                    |
-| `interview-ready`    | CustomEvent  | Fired after Shadow DOM mounts                                                 |
-| `interview-change`   | CustomEvent  | Fired on every answer/comment change (`detail: { session, questionnaire }`)   |
-| `interview-complete` | CustomEvent  | Fired on submission (`detail: { json, response, session, questionnaire }`)    |
+| Attribute / Event    | Type         | Description                                                                                    |
+| :------------------- | :----------- | :--------------------------------------------------------------------------------------------- |
+| `theme`              | attribute    | ThemeCAD theme name (`dark`, `light`, `nordic`, `emerald`, `solarized`, etc.)                  |
+| `readonly`           | boolean attr | Locks inputs for review-only rendering                                                         |
+| `src`                | attribute    | URL of a `.interview.json` or `.interview.md` file to fetch and load                           |
+| `styles-base`        | attribute    | Optional path to `styles/` directory (only needed in unbundled dev mode or to override styles) |
+| `interview-ready`    | CustomEvent  | Fired after Shadow DOM mounts                                                                  |
+| `interview-change`   | CustomEvent  | Fired on every answer/comment change (`detail: { session, questionnaire }`)                    |
+| `interview-complete` | CustomEvent  | Fired on submission (`detail: { json, response, session, questionnaire }`)                     |
 
-## 2. Programmatic ES Module API
+## 2. Programmatic ES Module / Global API
 
 ```js
-import { mountInterview } from './src/component/cognotik-interview.js';
+import { mountInterview } from 'https://interview.cognotik.com/cognotik-interview.esm.js';
 
 const handle = mountInterview(document.getElementById('container'), {
   questionnaire,
   theme: 'nordic',
+  shadow: true, // optional Shadow DOM style isolation
   logLevel: 'warn',
   onChange: (session) => console.log('draft', session),
   onComplete: (json) => console.log('completed', json),
@@ -44,6 +84,8 @@ const handle = mountInterview(document.getElementById('container'), {
 const md = handle.exportMarkdown({ adr: true });
 handle.destroy();
 ```
+
+With the IIFE bundle (`<script src="cognotik-interview.iife.js"></script>`), call `window.CognotikInterview.mountInterview(...)` or use `<cognotik-interview>` directly.
 
 ## 3. Chromeless Iframe (`embed.html`)
 

@@ -1,0 +1,10 @@
+dist/
+coverage/
+reports/
+node_modules/
+package-lock.json
+demo/series/
+demo/main-video/node_modules/
+e2e/node_modules/
+styles/themes.css
+src/shared/theme-manifest.js

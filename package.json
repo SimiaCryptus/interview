@@ -19,7 +19,9 @@
   },
   "exports": {
     ".": "./src/component/cognotik-interview.js",
-    "./core": "./src/core/index.js"
+    "./core": "./src/core/index.js",
+    "./bundle": "./dist/cognotik-interview.esm.js",
+    "./iife": "./dist/cognotik-interview.iife.js"
   },
   "files": [
     "src/core",

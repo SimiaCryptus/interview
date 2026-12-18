@@ -145,7 +145,51 @@ function buildStandaloneCli() {
   );
 }
 
+function buildEmbedLibraries() {
+  const esbuildBin = findEsbuild();
+  if (!esbuildBin) return;
+
+  const entryPath = path.join(root, 'src', 'component', 'cognotik-interview.js');
+  if (!existsSync(entryPath)) return;
+
+  const css = ['themes.css', 'main.css', 'interview.css']
+    .map((f) => readFileSync(path.join(root, 'styles', f), 'utf8'))
+    .join('\n');
+
+  const targets = [
+    {
+      file: 'cognotik-interview.esm.js',
+      args: [entryPath, '--bundle', '--format=esm', '--minify', '--target=es2022'],
+    },
+    {
+      file: 'cognotik-interview.iife.js',
+      args: [
+        entryPath,
+        '--bundle',
+        '--format=iife',
+        '--global-name=CognotikInterview',
+        '--minify',
+        '--target=es2022',
+      ],
+    },
+  ];
+
+  for (const target of targets) {
+    const rawBundle = execFileSync(esbuildBin, target.args, {
+      encoding: 'utf8',
+      maxBuffer: 10 * 1024 * 1024,
+    });
+    const outBundle = rawBundle.replace(/(['"])__EMBEDDED_STYLES__\1/, () => JSON.stringify(css));
+    const outPath = path.join(dist, target.file);
+    writeFileSync(outPath, outBundle, 'utf8');
+    console.log(
+      `Built embeddable JS library dist/${target.file} (${Math.round(Buffer.byteLength(outBundle) / 1024)} KB)`
+    );
+  }
+}
+
 buildStandaloneCli();
+buildEmbedLibraries();
 
 // Walk dist/ to compute deterministic cache hash and precache list
 /** @type {string[]} */
@@ -161,7 +205,14 @@ function walk(dir) {
       walk(full);
     } else {
       const rel = path.relative(dist, full).replace(/\\/g, '/');
-      if (rel === 'sw.js' || rel === 'public/sw.js' || rel === 'cognotik-interview.mjs') continue;
+      if (
+        rel === 'sw.js' ||
+        rel === 'public/sw.js' ||
+        rel === 'cognotik-interview.mjs' ||
+        rel === 'cognotik-interview.esm.js' ||
+        rel === 'cognotik-interview.iife.js'
+      )
+        continue;
       hasher.update(rel);
       hasher.update(readFileSync(full));
       if (

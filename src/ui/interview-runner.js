@@ -1422,53 +1422,53 @@ export function createInterviewRunner(container, options = {}) {
         const idx = visible.findIndex((x) => x.id === q.id);
         container.appendChild(buildQuestionCard(q, idx, visible.length));
 
-        // Sticky bottom action bar
-        if (options.showBottomBar !== false) {
-          const isLast = idx === visible.length - 1;
-          const bottom = el(doc, 'div', { className: 'bottom-bar' }, [
-            el(doc, 'div', { className: 'bottom-bar-inner' }, [
-              el(doc, 'button', {
-                type: 'button',
-                className: 'btn',
-                disabled: idx === 0,
-                text: '← Prev',
-                onClick: () => navigateStep(-1),
-              }),
-              el(doc, 'div', { className: 'speech-bar-group' }, [
-                options.onOpenQuestionMap
-                  ? el(doc, 'button', {
-                      type: 'button',
-                      className: 'btn btn-ghost',
-                      text: `${idx + 1} / ${visible.length} ▲`,
-                      onClick: () => options.onOpenQuestionMap?.(),
-                    })
-                  : el(doc, 'span', {
-                      className: 'muted',
-                      text: `${idx + 1} / ${visible.length}`,
-                    }),
-                stt.isSupported() && !readonly
-                  ? el(doc, 'button', {
-                      type: 'button',
-                      className: `btn ${stt.isListening() ? 'mic-active' : ''}`,
-                      'aria-label': 'Voice input',
-                      text: stt.isListening() ? '⏹' : '🎙',
-                      onClick: () => {
-                        if (stt.isListening()) stt.stop();
-                        else stt.start({ target: 'command', lang: questionnaire.locale });
-                      },
-                    })
-                  : null,
-              ]),
-              el(doc, 'button', {
-                type: 'button',
-                className: 'btn btn-primary',
-                text: isLast ? 'Finish & Export ✓' : 'Next →',
-                onClick: () => navigateStep(1),
-              }),
+        // Step navigation bar (sticky bottom bar in full-page mode, inline card in embedded mode)
+        const isLast = idx === visible.length - 1;
+        const navBarClass =
+          options.showBottomBar === false ? 'bottom-bar bottom-bar-inline' : 'bottom-bar';
+        const bottom = el(doc, 'div', { className: navBarClass }, [
+          el(doc, 'div', { className: 'bottom-bar-inner' }, [
+            el(doc, 'button', {
+              type: 'button',
+              className: 'btn',
+              disabled: idx === 0,
+              text: '← Prev',
+              onClick: () => navigateStep(-1),
+            }),
+            el(doc, 'div', { className: 'speech-bar-group' }, [
+              options.onOpenQuestionMap
+                ? el(doc, 'button', {
+                    type: 'button',
+                    className: 'btn btn-ghost',
+                    text: `${idx + 1} / ${visible.length} ▲`,
+                    onClick: () => options.onOpenQuestionMap?.(),
+                  })
+                : el(doc, 'span', {
+                    className: 'muted',
+                    text: `${idx + 1} / ${visible.length}`,
+                  }),
+              stt.isSupported() && !readonly
+                ? el(doc, 'button', {
+                    type: 'button',
+                    className: `btn ${stt.isListening() ? 'mic-active' : ''}`,
+                    'aria-label': 'Voice input',
+                    text: stt.isListening() ? '⏹' : '🎙',
+                    onClick: () => {
+                      if (stt.isListening()) stt.stop();
+                      else stt.start({ target: 'command', lang: questionnaire.locale });
+                    },
+                  })
+                : null,
             ]),
-          ]);
-          container.appendChild(bottom);
-        }
+            el(doc, 'button', {
+              type: 'button',
+              className: 'btn btn-primary',
+              text: isLast ? 'Finish & Export ✓' : 'Next →',
+              onClick: () => navigateStep(1),
+            }),
+          ]),
+        ]);
+        container.appendChild(bottom);
       }
     }
   }

@@ -31,6 +31,7 @@ const ALL_STEPS = [
   { name: 'lint:css', cmd: 'npm run lint:css', fix: 'npm run lint:css:fix' },
   { name: 'lint:html', cmd: 'npm run lint:html' },
   { name: 'lint:md', cmd: 'npm run lint:md' },
+  { name: 'typecheck', cmd: 'npm run typecheck' },
   { name: 'test', cmd: 'npm run test:coverage' },
   { name: 'build', cmd: 'npm run build' },
   { name: 'theme', cmd: 'npm run theme:check' },

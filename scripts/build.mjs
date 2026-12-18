@@ -121,19 +121,20 @@ function buildStandaloneCli() {
       .replace(/<link rel="stylesheet" href="\.\/styles\/main\.css" \/>\s*/g, '')
       .replace(
         /<link rel="stylesheet" href="\.\/styles\/interview\.css" \/>/,
-        `<style>\n${css}\n</style>`
+        () => `<style>\n${css}\n</style>`
       )
       .replace(/<link rel="manifest" href="\.\/public\/manifest\.webmanifest" \/>\s*/g, '')
       .replaceAll('./public/favicon.svg', faviconDataUri)
       .replaceAll('./logo.svg', logoDataUri)
       .replace(
         '<script type="module" src="./src/main.js"></script>',
-        `<script type="module">\n${bundledJs.replace(/<\/script>/gi, '<\\/script>')}\n</script>`
+        () =>
+          `<script type="module">\n${bundledJs.replace(/<\/script>/gi, '<\\/script>')}\n</script>`
       );
   }
 
   const outCli = embeddedHtml
-    ? cliTemplate.replace("'__EMBEDDED_APP_HTML__'", JSON.stringify(embeddedHtml))
+    ? cliTemplate.replace("'__EMBEDDED_APP_HTML__'", () => JSON.stringify(embeddedHtml))
     : cliTemplate;
 
   const outPath = path.join(dist, 'cognotik-interview.mjs');

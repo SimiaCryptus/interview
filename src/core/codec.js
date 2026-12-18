@@ -64,7 +64,7 @@ export async function decodePayloadString(encoded) {
     throw new Error('Encoded payload must be a non-empty string.');
   }
   const compressed = base64UrlToBytes(encoded.trim());
-  const stream = new Blob([compressed])
+  const stream = new Blob([/** @type {BlobPart} */ (compressed)])
     .stream()
     .pipeThrough(new DecompressionStream('deflate-raw'));
   const reader = stream.getReader();

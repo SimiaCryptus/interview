@@ -109,7 +109,7 @@ function matchOption(fragment, options) {
  * Parse a final speech transcript into a structured action for the active question.
  * @param {string} rawTranscript
  * @param {any} question
- * @returns {{ type: string, optionId?: string, text?: string, rating?: number, label?: string }}
+ * @returns {{ type: string, optionId?: string, requirementId?: string, text?: string, rating?: number, label?: string }}
  */
 export function parseVoiceCommand(rawTranscript, question) {
   const raw = (rawTranscript || '').trim();

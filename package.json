@@ -62,6 +62,7 @@
     "prettier": "^3.5.3",
     "stylelint": "^16.16.0",
     "stylelint-config-standard": "^37.0.0",
-    "stylelint-prettier": "^5.0.3"
+    "stylelint-prettier": "^5.0.3",
+    "typescript": "^5.8.0"
   }
 }

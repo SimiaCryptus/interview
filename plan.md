@@ -18,13 +18,13 @@ _Target URL: `https://interview.cognotik.com/`_
 
 Rather than building five separate apps, one declarative schema and engine adapts its UI chrome, scoring, and export templates across five first-class modes:
 
-| Mode | Use Case (`idea.md`) | Key Mechanics & UX Emphasis | Primary Export Output |
-| :--- | :--- | :--- | :--- |
-| **`intake`** | Gather information from a user | Conditional branching (`showIf`), free-form + multi-select, per-option clarifications, unhurried progress | Structured Q&A JSON + Markdown brief |
-| **`prep`** | Prepare a user for an interview | Spoken prompts (TTS), voice dictation answers (STT), suggested answer timer, optional self-review rubric/hints, full transcript | Interview transcript + timing + self-assessment for agent coaching |
-| **`quiz`** | Test / rehearse user knowledge | Per-question timing & optional hard time limits, answer keys, immediate or deferred grading, confidence/hesitation metrics (`answerChangeCount`) | Graded scorecard + per-question timing breakdown |
-| **`poll`** | "What type of flower are you?" entertainment polls | Weighted trait/archetype matrix across options, playful step-by-step flow, shareable result card | Archetype outcome + trait vector + shareable summary |
-| **`decision`** | Make technical decision(s) | Highlighted **Recommended** defaults (with rationale + optional "Blind Mode" to avoid anchoring), pros/cons per option, non-exclusive multi-select, per-option objections/caveats | Decision matrix + **ADR-ready Markdown** highlighting deviations from recommendations |
+| Mode           | Use Case (`idea.md`)                               | Key Mechanics & UX Emphasis                                                                                                                                                       | Primary Export Output                                                                 |
+| :------------- | :------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------ |
+| **`intake`**   | Gather information from a user                     | Conditional branching (`showIf`), free-form + multi-select, per-option clarifications, unhurried progress                                                                         | Structured Q&A JSON + Markdown brief                                                  |
+| **`prep`**     | Prepare a user for an interview                    | Spoken prompts (TTS), voice dictation answers (STT), suggested answer timer, optional self-review rubric/hints, full transcript                                                   | Interview transcript + timing + self-assessment for agent coaching                    |
+| **`quiz`**     | Test / rehearse user knowledge                     | Per-question timing & optional hard time limits, answer keys, immediate or deferred grading, confidence/hesitation metrics (`answerChangeCount`)                                  | Graded scorecard + per-question timing breakdown                                      |
+| **`poll`**     | "What type of flower are you?" entertainment polls | Weighted trait/archetype matrix across options, playful step-by-step flow, shareable result card                                                                                  | Archetype outcome + trait vector + shareable summary                                  |
+| **`decision`** | Make technical decision(s)                         | Highlighted **Recommended** defaults (with rationale + optional "Blind Mode" to avoid anchoring), pros/cons per option, non-exclusive multi-select, per-option objections/caveats | Decision matrix + **ADR-ready Markdown** highlighting deviations from recommendations |
 
 ### Guiding Architectural Principles
 
@@ -280,19 +280,19 @@ The questionnaire format is designed to be **trivial for an LLM agent to generat
 
 ### 3.2 Question Types & Option Semantics
 
-| `type` | Behavior | Key Fields |
-| :--- | :--- | :--- |
-| **`single`** | Mutually exclusive multiple choice (radio group). Supports optional `allowOther: true` free-form input as a selectable option. | `options[]`, `allowOther`, `recommended` |
-| **`multi`** | Non-exclusive multiple choice (checkbox group). Supports `minSelect`, `maxSelect`, `allowOther`, and per-option `exclusive: true` (selecting an exclusive option such as "None of the above" clears all non-exclusive selections, and vice versa). | `options[]`, `minSelect`, `maxSelect`, `exclusive` |
-| **`freeform`** | Open-ended text or dictated response (`multiline` textarea or single-line input), with optional character/word guidance and voice dictation. | `placeholder`, `multiline`, `maxLength` |
-| **`rating`** _(optional)_ | Discrete Likert / numeric scale (e.g., 1–5 with low/high labels) for confidence ratings or interview self-scoring. | `min`, `max`, `minLabel`, `maxLabel` |
+| `type`                    | Behavior                                                                                                                                                                                                                                           | Key Fields                                         |
+| :------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------- |
+| **`single`**              | Mutually exclusive multiple choice (radio group). Supports optional `allowOther: true` free-form input as a selectable option.                                                                                                                     | `options[]`, `allowOther`, `recommended`           |
+| **`multi`**               | Non-exclusive multiple choice (checkbox group). Supports `minSelect`, `maxSelect`, `allowOther`, and per-option `exclusive: true` (selecting an exclusive option such as "None of the above" clears all non-exclusive selections, and vice versa). | `options[]`, `minSelect`, `maxSelect`, `exclusive` |
+| **`freeform`**            | Open-ended text or dictated response (`multiline` textarea or single-line input), with optional character/word guidance and voice dictation.                                                                                                       | `placeholder`, `multiline`, `maxLength`            |
+| **`rating`** _(optional)_ | Discrete Likert / numeric scale (e.g., 1–5 with low/high labels) for confidence ratings or interview self-scoring.                                                                                                                                 | `min`, `max`, `minLabel`, `maxLabel`               |
 
 ### 3.3 Mode-Specific Extensions
 
 - **Quiz (`mode: "quiz"`) & Interview Prep (`mode: "prep"`)**:
   - Question `answerKey`: `{ correctOptionIds?: string[], points?: number, explanation?: string, rubric?: string[] }`.
   - In `quiz` mode, `timeLimitSec` triggers a countdown bar and auto-marks `timedOut: true` (either auto-advancing or locking input, configurable via `onTimeout: "warn" | "lock" | "advance"`).
-  - In `prep` mode, `rubric` points can be revealed *after* the user submits/dictates their answer so they can self-grade before exporting to their coaching agent.
+  - In `prep` mode, `rubric` points can be revealed _after_ the user submits/dictates their answer so they can self-grade before exporting to their coaching agent.
 - **Entertainment Polls (`mode: "poll"`)**:
   - Option `weights`: `Record<string, number>` (e.g., `{ "sunflower": 3, "orchid": 1, "cactus": 0 }`).
   - Top-level `outcomes[]`: `{ id, title, subtitle, description, traits?: string[], badge?: string, accent?: string }`.
@@ -321,12 +321,14 @@ mode: decision
 ---
 
 ## q1: Which consistency model is required for order writes? [single, required, other]
+
 > Consider peak flash-sale traffic (~15k writes/sec).
 
 - ( ) Strong ACID [id:strong, recommended] -- Prevents inventory race conditions.
 - ( ) Eventual Consistency [id:eventual]
 
 ## q2: Required operational capabilities? [multi, other]
+
 - [ ] Point-in-time recovery [id:pitr, recommended]
 - [ ] Change Data Capture [id:cdc]
 - [ ] None of the above [id:none, exclusive]
@@ -419,8 +421,8 @@ Accurate timing is essential for `quiz` and `prep` modes and useful for diagnosi
 ### 4.3 Export Formats & Delivery Channels
 
 1. **Canonical JSON (`.response.json`)**:
-   - *Full Bundle* (default): Includes question prompts, option labels, comments, timing, and evaluation.
-   - *Compact JSON*: Minimal `{ questionId, selectedOptionIds, otherText, freeformText, questionComment, optionComments, timing }` for tight token budgets.
+   - _Full Bundle_ (default): Includes question prompts, option labels, comments, timing, and evaluation.
+   - _Compact JSON_: Minimal `{ questionId, selectedOptionIds, otherText, freeformText, questionComment, optionComments, timing }` for tight token budgets.
 2. **Structured Markdown (`.response.md`)**:
    - YAML frontmatter (`questionnaire_id`, `mode`, `completed_at`, `total_active_sec`, `score`/`outcome`).
    - Executive Summary (for `decision`: table of Decisions & Deviations; for `quiz`: Score & Timing table; for `poll`: Winning Archetype & Trait Breakdown).
@@ -438,13 +440,13 @@ Accurate timing is essential for `quiz` and `prep` modes and useful for diagnosi
 
 Because the site is 100% static, questionnaires enter the app through five zero-backend channels:
 
-| Channel | Mechanism | Best For |
-| :--- | :--- | :--- |
-| **1. Compressed URL Hash (`#q=...`)** | `CompressionStream('deflate-raw')` + Base64URL (`src/core/codec.js`). Never hits server logs (fragment stays client-side). | Agent gives human a single clickable link in chat, Slack, or email. |
-| **2. Paste / Quick Import** | Modal accepts raw JSON or `.interview.md` pasted from an LLM response; auto-detects format and shows live validation diagnostics. | Large questionnaires (> 16 KB) or offline copy-paste workflows. |
-| **3. Drag-and-Drop / File Picker / PWA `file_handlers`** | Opens `.interview.json` or `.interview.md` locally; OS file association opens directly in installed PWA. | Local repo workflows and archived interview templates. |
-| **4. Built-in Sample Gallery** | Five curated built-in demos (one per mode) available offline from the landing screen and topbar. | First-time orientation, testing, and E2E demos. |
-| **5. Embed / `postMessage` API** | Host page passes questionnaire object directly to `<cognotik-interview>` or `embed.html`. | Embedding inside `Markdown2`, IDE webviews, or agent UIs. |
+| Channel                                                  | Mechanism                                                                                                                         | Best For                                                            |
+| :------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------ |
+| **1. Compressed URL Hash (`#q=...`)**                    | `CompressionStream('deflate-raw')` + Base64URL (`src/core/codec.js`). Never hits server logs (fragment stays client-side).        | Agent gives human a single clickable link in chat, Slack, or email. |
+| **2. Paste / Quick Import**                              | Modal accepts raw JSON or `.interview.md` pasted from an LLM response; auto-detects format and shows live validation diagnostics. | Large questionnaires (> 16 KB) or offline copy-paste workflows.     |
+| **3. Drag-and-Drop / File Picker / PWA `file_handlers`** | Opens `.interview.json` or `.interview.md` locally; OS file association opens directly in installed PWA.                          | Local repo workflows and archived interview templates.              |
+| **4. Built-in Sample Gallery**                           | Five curated built-in demos (one per mode) available offline from the landing screen and topbar.                                  | First-time orientation, testing, and E2E demos.                     |
+| **5. Embed / `postMessage` API**                         | Host page passes questionnaire object directly to `<cognotik-interview>` or `embed.html`.                                         | Embedding inside `Markdown2`, IDE webviews, or agent UIs.           |
 
 ### URL Hash Payload Sizing & Guardrails
 
@@ -502,11 +504,11 @@ Two distinct STT modes:
     - `interview:session:<sessionId>` — full working state (answers, comments, timing, questionnaire copy if loaded via paste/URL).
 - **IndexedDB Archival & Quota Protection**:
   - Completed sessions and large questionnaire snapshots (> 100 KB) are mirrored to IndexedDB (`cognotik-interview-db`).
-  - If `localStorage.setItem` throws `QuotaExceededError`, the storage manager automatically evicts the oldest *completed* sessions from `localStorage` (retaining them in IndexedDB) and retries without losing the active draft.
+  - If `localStorage.setItem` throws `QuotaExceededError`, the storage manager automatically evicts the oldest _completed_ sessions from `localStorage` (retaining them in IndexedDB) and retries without losing the active draft.
 - **Cross-Tab Safety**:
   - Uses `BroadcastChannel('cognotik-interview-sync')` (with `window.addEventListener('storage', ...)` fallback) to detect concurrent edits to the same `sessionId` in another tab and offer a non-destructive reload/fork banner.
 - **Draft Recovery**:
-  - Re-opening the same `#q=...` URL or file checks `interview:index` by `questionnaireHash`. If an in-progress draft exists, it resumes automatically (with a subtle banner: *"Resumed draft from 2m ago · Start Fresh"*).
+  - Re-opening the same `#q=...` URL or file checks `interview:index` by `questionnaireHash`. If an in-progress draft exists, it resumes automatically (with a subtle banner: _"Resumed draft from 2m ago · Start Fresh"_).
 
 ### 7.2 PWA Standards (`public/manifest.webmanifest` & `public/sw.js`)
 
@@ -519,7 +521,7 @@ Two distinct STT modes:
 - **Service Worker (`sw.js`)**:
   - Precaches the app shell (`index.html`, styles, JS bundles, icons, built-in samples).
   - Build script (`scripts/build.mjs`) stamps a deterministic `CACHE_VERSION` hash and precache manifest automatically.
-  - Cleans up old caches on `activate`; shows an unobtrusive *"Update ready — Reload"* banner when a new SW enters `waiting` state (never force-reloading mid-answer).
+  - Cleans up old caches on `activate`; shows an unobtrusive _"Update ready — Reload"_ banner when a new SW enters `waiting` state (never force-reloading mid-answer).
   - Disabled / no-op when running inside `embed.html` or local dev server.
 
 ---
@@ -546,7 +548,7 @@ Two distinct STT modes:
   - **Pros / Cons**: Compact two-column green/amber chips when present in `decision` mode.
   - **"Other" Free-Form Option**: Selecting "Other" reveals an inline auto-focused input (with mic dictation button) right inside the option card.
 - **Per-Option & Per-Question Comments**:
-  - Each option card has a quiet trailing comment icon (`💬`, turning highlighted with a dot badge when a comment exists). Tapping it expands a compact inline note input attached specifically to that option (e.g., *"Why I'm rejecting Option A"* or *"Caveat if we pick Option B"*).
+  - Each option card has a quiet trailing comment icon (`💬`, turning highlighted with a dot badge when a comment exists). Tapping it expands a compact inline note input attached specifically to that option (e.g., _"Why I'm rejecting Option A"_ or _"Caveat if we pick Option B"_).
   - Each question has an expandable **"Add question note / context"** footer (always one tap or `C` key away) with its own dictation button.
 - **Mobile-First Bottom Action Bar**:
   - Fixed within thumb reach (`padding-bottom: env(safe-area-inset-bottom)`):
@@ -613,12 +615,12 @@ Modeled on `tools/git-untangle/gitscope/src/logger.ts`:
 
 ### 11.1 Automated Testing Strategy
 
-| Layer | Runner & Tools | Coverage & Targets |
-| :--- | :--- | :--- |
-| **Core Unit Tests** | Vitest (`@vitest/coverage-v8`) | **≥ 85% coverage** (lines/branches/functions/statements) on `src/core/`: schema validator, Markdown parser, branching evaluator, timer state machine, quiz/poll/decision scoring, JSON/MD/ADR exporters, voice command parser. |
-| **Property / Fuzz Tests** | `fast-check` | Round-trip invariants for `codec.js` (`deflate-raw` + Base64URL), schema validation resilience on arbitrary inputs, exporter determinism. |
-| **Platform / Adapter Tests** | Vitest + fake timers / mocked `localStorage` & Web Speech API | Debounced + unload persistence, quota eviction, TTS sentence chunking, Safari STT retry backoff. |
-| **Browser E2E & A11y** | Playwright + `@axe-core/playwright` | All 5 modes end-to-end, mobile viewport (`390×844`), reload draft recovery, offline PWA boot, `examples/embed.html` multi-instance smoke test, zero console errors, zero critical axe violations. |
+| Layer                        | Runner & Tools                                                | Coverage & Targets                                                                                                                                                                                                             |
+| :--------------------------- | :------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Core Unit Tests**          | Vitest (`@vitest/coverage-v8`)                                | **≥ 85% coverage** (lines/branches/functions/statements) on `src/core/`: schema validator, Markdown parser, branching evaluator, timer state machine, quiz/poll/decision scoring, JSON/MD/ADR exporters, voice command parser. |
+| **Property / Fuzz Tests**    | `fast-check`                                                  | Round-trip invariants for `codec.js` (`deflate-raw` + Base64URL), schema validation resilience on arbitrary inputs, exporter determinism.                                                                                      |
+| **Platform / Adapter Tests** | Vitest + fake timers / mocked `localStorage` & Web Speech API | Debounced + unload persistence, quota eviction, TTS sentence chunking, Safari STT retry backoff.                                                                                                                               |
+| **Browser E2E & A11y**       | Playwright + `@axe-core/playwright`                           | All 5 modes end-to-end, mobile viewport (`390×844`), reload draft recovery, offline PWA boot, `examples/embed.html` multi-instance smoke test, zero console errors, zero critical axe violations.                              |
 
 ### 11.2 Quality Gate & CI/CD
 
@@ -646,6 +648,7 @@ Aligned with [e2e-demo-standard.md](../../docs/e2e-demo-standard.md) using `@cog
 ## 12. Phased Implementation Roadmap
 
 ### Phase 1 — Core Engine, Schema & Persistence Foundation
+
 - Scaffold repository (`package.json`, linters, `scripts/check.mjs`, `theme.themecad.js`, `logo.svg`, favicons).
 - Implement `src/core/`: `schema.js`, `md-parser.js`, `codec.js`, `hash.js`, `branching.js`, `timer.js`, `scoring.js`, `session.js`, `exporters.js`, `voice-commands.js`, `logger.js`.
 - Implement `src/platform/storage.js` (`localStorage` + IndexedDB + cross-tab sync).
@@ -653,22 +656,26 @@ Aligned with [e2e-demo-standard.md](../../docs/e2e-demo-standard.md) using `@cog
 - Achieve ≥ 85% unit + `fast-check` property test coverage on `src/core/`.
 
 ### Phase 2 — Mobile-First Interactive UI, Comments & Exporters
+
 - Build `index.html`, `styles/`, standard Cognotik topbar, and About `<dialog>` modal.
 - Implement Step-by-Step and Overview views (`question-view.js`), radio/checkbox/exclusive/other/freeform controls, Recommended badges + Blind Mode, inline per-option & per-question comments (`comment-widget.js`), and live timer (`timer-widget.js`).
 - Build Loader/Import modal (Paste JSON/MD, Drop file, Samples, `#q=` Link generator) and Session History drawer.
 - Build mode-specific Results views (`results-view.js`) with one-click Copy/Download JSON, Markdown, and ADR export.
 
 ### Phase 3 — Bidirectional Text & Speech Engine
+
 - Implement `speech-tts.js` (sentence chunking, `cancel()`-before-`speak()`, async voice loading, highlight sync) and `speech-stt.js` (field dictation, hands-free command mode, synchronous gesture start, Safari audio-session retry).
 - Wire `speech-bar.js` and inline dictation buttons on free-form and comment fields.
 - Verify mobile ergonomics and graceful degradation across Chrome, Safari/WebKit, and Firefox.
 
 ### Phase 4 — PWA, Embeddable Library & Documentation
+
 - Wire `public/manifest.webmanifest` (`file_handlers`, `share_target`) and build-versioned `public/sw.js` with update toast and offline indicator.
 - Build `<cognotik-interview>` Web Component, `mountInterview()` API, chromeless `embed.html`, and live `examples/embed.html` demo.
 - Author complete documentation: `README.md`, `COGNOTIK.md`, `docs/model.md`, `docs/format.md`, `docs/embedding.md`, `docs/architecture.md`, `docs/onboarding.md` (with copy-pasteable Agent Authoring Prompt & URL-encoding recipe).
 
 ### Phase 5 — Verification, Narrated Demos & Production Deployment
+
 - Add Playwright functional + accessibility (`axe-core`) + offline PWA + embed smoke tests.
 - Author `@cognotik/e2e-demo-kit` 4-episode narrated demo series and HyperFrames `demo/main-video/`.
 - Configure `terraform/`, `deploy.sh`, `.github/workflows/ci.yml`, `entry.json`, and integrate into root `Tools/` (`deploy-all.sh`, `manifest:build`, `build:seo:prod`).
@@ -677,10 +684,10 @@ Aligned with [e2e-demo-standard.md](../../docs/e2e-demo-standard.md) using `@cog
 
 ## 13. Key Risks & Mitigations
 
-| Risk | Impact | Mitigation |
-| :--- | :--- | :--- |
-| **iOS Safari Web Speech API quirks** (post-TTS STT failure, 15s TTS cutoff, silent queue) | Broken voice experience on iPhones | Chunk TTS into ≤ 140-char sentences; always `cancel()` before `speak()`; bind `recognition.start()` synchronously to tap handlers; escalating retry wrapper after TTS; graceful fallback to OS keyboard dictation. |
-| **URL hash length limits** on large agent-generated interviews | Truncated `#q=` links in chat apps or browsers | Use `deflate-raw` + Base64URL; warn above 8,000 chars and offer `.interview.json`/`.interview.md` file or clipboard paste as first-class alternatives. |
-| **`localStorage` 5 MB quota** with many saved sessions | Silent write failures or lost work | Mirror completed/large sessions to IndexedDB; catch `QuotaExceededError` and evict oldest completed sessions from `localStorage` automatically. |
-| **XSS via agent-supplied prompts or options** | Script execution on `interview.cognotik.com` or host pages | Strict schema validation, zero `eval`, sanitized Markdown renderer with raw HTML escaping and `https://`-only links; Shadow DOM isolation in embed mode. |
-| **Timer inflation when user switches tabs or locks phone** | Skewed quiz/prep timing telemetry | Use monotonic `performance.now()` deltas paused automatically on `document.visibilitychange` (`hidden`) and `window.blur`, tracking `activeDurationMs` separately from wall-clock elapsed time. |
+| Risk                                                                                      | Impact                                                     | Mitigation                                                                                                                                                                                                         |
+| :---------------------------------------------------------------------------------------- | :--------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **iOS Safari Web Speech API quirks** (post-TTS STT failure, 15s TTS cutoff, silent queue) | Broken voice experience on iPhones                         | Chunk TTS into ≤ 140-char sentences; always `cancel()` before `speak()`; bind `recognition.start()` synchronously to tap handlers; escalating retry wrapper after TTS; graceful fallback to OS keyboard dictation. |
+| **URL hash length limits** on large agent-generated interviews                            | Truncated `#q=` links in chat apps or browsers             | Use `deflate-raw` + Base64URL; warn above 8,000 chars and offer `.interview.json`/`.interview.md` file or clipboard paste as first-class alternatives.                                                             |
+| **`localStorage` 5 MB quota** with many saved sessions                                    | Silent write failures or lost work                         | Mirror completed/large sessions to IndexedDB; catch `QuotaExceededError` and evict oldest completed sessions from `localStorage` automatically.                                                                    |
+| **XSS via agent-supplied prompts or options**                                             | Script execution on `interview.cognotik.com` or host pages | Strict schema validation, zero `eval`, sanitized Markdown renderer with raw HTML escaping and `https://`-only links; Shadow DOM isolation in embed mode.                                                           |
+| **Timer inflation when user switches tabs or locks phone**                                | Skewed quiz/prep timing telemetry                          | Use monotonic `performance.now()` deltas paused automatically on `document.visibilitychange` (`hidden`) and `window.blur`, tracking `activeDurationMs` separately from wall-clock elapsed time.                    |

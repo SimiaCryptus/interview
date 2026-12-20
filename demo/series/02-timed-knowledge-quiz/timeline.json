@@ -3,8 +3,8 @@
   "slug": "02-timed-knowledge-quiz",
   "title": "Timed Knowledge Quiz & Grading",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-14T15:51:57.159Z",
-  "clockOriginEpochMs": 1797263485208,
+  "generatedAt": "2026-12-20T00:52:39.161Z",
+  "clockOriginEpochMs": 1797727925285,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,15 +13,15 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 30520,
-    "rawVideoDurationMs": 30000
+    "durationMs": 31560,
+    "rawVideoDurationMs": 31040
   },
   "segments": {
     "introSplash": null,
     "gameplay": {
       "startMs": 0,
-      "endMs": 30520,
-      "durationMs": 30520,
+      "endMs": 31560,
+      "durationMs": 31560,
       "label": "gameplay"
     },
     "outroSplash": null,
@@ -36,23 +36,23 @@
       {
         "title": "Load Timed Quiz Sample",
         "status": "passed",
-        "startMs": 632,
-        "endMs": 7348,
-        "durationMs": 6716
+        "startMs": 614,
+        "endMs": 7751,
+        "durationMs": 7137
       },
       {
         "title": "Answer with Immediate Explanation",
         "status": "passed",
-        "startMs": 7348,
-        "endMs": 14451,
-        "durationMs": 7103
+        "startMs": 7751,
+        "endMs": 15130,
+        "durationMs": 7379
       },
       {
         "title": "Complete Multi-Select & View Scorecard",
         "status": "passed",
-        "startMs": 14451,
-        "endMs": 28146,
-        "durationMs": 13695
+        "startMs": 15130,
+        "endMs": 29559,
+        "durationMs": 14429
       }
     ]
   },
@@ -60,9 +60,9 @@
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 632,
-      "endMs": 6792,
-      "durationMs": 6160,
+      "startMs": 614,
+      "endMs": 6854,
+      "durationMs": 6240,
       "data": {
         "cueIndex": 1,
         "text": "Load the built-in Web Platform quiz to rehearse technical knowledge with live per-question countdown timers.",
@@ -74,8 +74,8 @@
     {
       "kind": "click",
       "label": "open-loader-btn",
-      "startMs": 632,
-      "endMs": 731,
+      "startMs": 614,
+      "endMs": 718,
       "point": {
         "x": 316.6,
         "y": 26.8,
@@ -102,13 +102,13 @@
         "button": "left"
       },
       "id": 2,
-      "durationMs": 99
+      "durationMs": 104
     },
     {
       "kind": "click",
       "label": "QUIZ Web Platform & Browser Internals Quiz Timed Knowledge Rehearsal",
-      "startMs": 731,
-      "endMs": 853,
+      "startMs": 718,
+      "endMs": 839,
       "point": {
         "x": 872.5,
         "y": 280.9,
@@ -134,28 +134,28 @@
         "button": "left"
       },
       "id": 3,
-      "durationMs": 122
+      "durationMs": 121
     },
     {
       "kind": "screenshot",
       "label": "01-quiz-start",
-      "startMs": 7263,
-      "endMs": 7348,
+      "startMs": 7321,
+      "endMs": 7751,
       "data": {
         "slug": "01-quiz-start",
         "narrative": "Timed quiz question with live countdown badge",
-        "imageRelPath": "screenshots/01-01-quiz-start.png",
+        "imageRelPath": "screenshots/01-01-quiz-start.webp",
         "index": 1
       },
       "id": 4,
-      "durationMs": 85
+      "durationMs": 430
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 7348,
-      "endMs": 13908,
-      "durationMs": 6560,
+      "startMs": 7751,
+      "endMs": 14231,
+      "durationMs": 6480,
       "data": {
         "cueIndex": 2,
         "text": "Selecting an answer in quiz mode can reveal immediate explanations while tracking response time and revisions.",
@@ -167,8 +167,8 @@
     {
       "kind": "click",
       "label": "B transform and opacity",
-      "startMs": 7348,
-      "endMs": 7403,
+      "startMs": 7751,
+      "endMs": 7790,
       "point": {
         "x": 696,
         "y": 484.8,
@@ -195,27 +195,27 @@
         "button": "left"
       },
       "id": 6,
-      "durationMs": 55
+      "durationMs": 39
     },
     {
       "kind": "screenshot",
       "label": "02-immediate-explanation",
-      "startMs": 14373,
-      "endMs": 14451,
+      "startMs": 14697,
+      "endMs": 15130,
       "data": {
         "slug": "02-immediate-explanation",
         "narrative": "Immediate explanation shown after selecting the right answer",
-        "imageRelPath": "screenshots/02-02-immediate-explanation.png",
+        "imageRelPath": "screenshots/02-02-immediate-explanation.webp",
         "index": 2
       },
       "id": 7,
-      "durationMs": 78
+      "durationMs": 433
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 14451,
-      "endMs": 14492,
+      "startMs": 15131,
+      "endMs": 15169,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -241,13 +241,13 @@
         "button": "left"
       },
       "id": 8,
-      "durationMs": 41
+      "durationMs": 38
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 14492,
-      "endMs": 20412,
+      "startMs": 15169,
+      "endMs": 21089,
       "durationMs": 5920,
       "data": {
         "cueIndex": 3,
@@ -260,8 +260,8 @@
     {
       "kind": "click",
       "label": "A The fragment is never sent to the HTTP server in requests",
-      "startMs": 14492,
-      "endMs": 14547,
+      "startMs": 15169,
+      "endMs": 15237,
       "point": {
         "x": 696,
         "y": 411.6,
@@ -288,13 +288,13 @@
         "button": "left"
       },
       "id": 10,
-      "durationMs": 55
+      "durationMs": 68
     },
     {
       "kind": "click",
       "label": "C Fragments can carry compressed client-side state safely offline",
-      "startMs": 14547,
-      "endMs": 14590,
+      "startMs": 15237,
+      "endMs": 15287,
       "point": {
         "x": 696,
         "y": 557.9,
@@ -321,27 +321,27 @@
         "button": "left"
       },
       "id": 11,
-      "durationMs": 43
+      "durationMs": 50
     },
     {
       "kind": "screenshot",
       "label": "03-quiz-multi",
-      "startMs": 20877,
-      "endMs": 20970,
+      "startMs": 21554,
+      "endMs": 21996,
       "data": {
         "slug": "03-quiz-multi",
         "narrative": "Multi-select question with max 2 selections",
-        "imageRelPath": "screenshots/03-03-quiz-multi.png",
+        "imageRelPath": "screenshots/03-03-quiz-multi.webp",
         "index": 3
       },
       "id": 12,
-      "durationMs": 93
+      "durationMs": 442
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 20970,
-      "endMs": 21027,
+      "startMs": 21996,
+      "endMs": 22036,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -367,13 +367,13 @@
         "button": "left"
       },
       "id": 13,
-      "durationMs": 57
+      "durationMs": 40
     },
     {
       "kind": "click",
       "label": "A It is monotonic and unaffected by NTP/system clock adjustments",
-      "startMs": 21027,
-      "endMs": 21076,
+      "startMs": 22036,
+      "endMs": 22092,
       "point": {
         "x": 696,
         "y": 411.6,
@@ -400,13 +400,13 @@
         "button": "left"
       },
       "id": 14,
-      "durationMs": 49
+      "durationMs": 56
     },
     {
       "kind": "click",
       "label": "Finish & Export ✓",
-      "startMs": 21076,
-      "endMs": 21138,
+      "startMs": 22092,
+      "endMs": 22141,
       "point": {
         "x": 1076.7,
         "y": 968.4,
@@ -432,13 +432,13 @@
         "button": "left"
       },
       "id": 15,
-      "durationMs": 62
+      "durationMs": 49
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 21145,
-      "endMs": 27545,
+      "startMs": 22146,
+      "endMs": 28546,
       "durationMs": 6400,
       "data": {
         "cueIndex": 4,
@@ -451,16 +451,16 @@
     {
       "kind": "screenshot",
       "label": "04-quiz-scorecard",
-      "startMs": 28013,
-      "endMs": 28145,
+      "startMs": 29013,
+      "endMs": 29559,
       "data": {
         "slug": "04-quiz-scorecard",
         "narrative": "100% graded quiz scorecard and export preview",
-        "imageRelPath": "screenshots/04-04-quiz-scorecard.png",
+        "imageRelPath": "screenshots/04-04-quiz-scorecard.webp",
         "index": 4
       },
       "id": 17,
-      "durationMs": 132
+      "durationMs": 546
     }
   ]
 }

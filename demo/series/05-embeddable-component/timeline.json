@@ -3,8 +3,8 @@
   "slug": "05-embeddable-component",
   "title": "Embeddable Web Component & Host Theme Sync",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-14T15:53:45.748Z",
-  "clockOriginEpochMs": 1797263599441,
+  "generatedAt": "2026-12-20T00:54:06.569Z",
+  "clockOriginEpochMs": 1797728019390,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,15 +13,15 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 25840,
-    "rawVideoDurationMs": 25320
+    "durationMs": 25800,
+    "rawVideoDurationMs": 25280
   },
   "segments": {
     "introSplash": null,
     "gameplay": {
       "startMs": 0,
-      "endMs": 25840,
-      "durationMs": 25840,
+      "endMs": 25800,
+      "durationMs": 25800,
       "label": "gameplay"
     },
     "outroSplash": null,
@@ -29,30 +29,30 @@
       {
         "title": "Embeddable Web Component & Host Theme Sync",
         "status": "running",
-        "startMs": 1,
-        "endMs": 1,
+        "startMs": 0,
+        "endMs": 0,
         "durationMs": 0
       },
       {
         "title": "Load Multi-Instance Host Page",
         "status": "passed",
-        "startMs": 592,
-        "endMs": 8323,
-        "durationMs": 7731
+        "startMs": 586,
+        "endMs": 8578,
+        "durationMs": 7992
       },
       {
         "title": "Interact Independently & Observe Live Host State",
         "status": "passed",
-        "startMs": 8323,
-        "endMs": 16386,
-        "durationMs": 8063
+        "startMs": 8578,
+        "endMs": 16925,
+        "durationMs": 8347
       },
       {
         "title": "Synchronize Host Theme",
         "status": "passed",
-        "startMs": 16386,
-        "endMs": 23424,
-        "durationMs": 7038
+        "startMs": 16925,
+        "endMs": 24233,
+        "durationMs": 7308
       }
     ]
   },
@@ -60,9 +60,9 @@
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 629,
-      "endMs": 7669,
-      "durationMs": 7040,
+      "startMs": 618,
+      "endMs": 7498,
+      "durationMs": 6880,
       "data": {
         "cueIndex": 1,
         "text": "Cognotik Interview ships as a reusable Shadow DOM Web Component that embeds cleanly on any third-party page.",
@@ -74,23 +74,23 @@
     {
       "kind": "screenshot",
       "label": "01-embed-initial",
-      "startMs": 8135,
-      "endMs": 8323,
+      "startMs": 7962,
+      "endMs": 8578,
       "data": {
         "slug": "01-embed-initial",
         "narrative": "Two isolated <cognotik-interview> instances on one host page",
-        "imageRelPath": "screenshots/01-01-embed-initial.png",
+        "imageRelPath": "screenshots/01-01-embed-initial.webp",
         "index": 1
       },
       "id": 2,
-      "durationMs": 188
+      "durationMs": 616
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 8323,
-      "endMs": 15763,
-      "durationMs": 7440,
+      "startMs": 8578,
+      "endMs": 15858,
+      "durationMs": 7280,
       "data": {
         "cueIndex": 2,
         "text": "Two independent instances run side-by-side without state collisions, emitting live JSON events back to the host page.",
@@ -102,8 +102,8 @@
     {
       "kind": "click",
       "label": "A Strong ACID (Serializable / Snapshot) ★ Recommended Zero overselling; slightly",
-      "startMs": 8323,
-      "endMs": 8405,
+      "startMs": 8578,
+      "endMs": 8648,
       "point": {
         "x": 343,
         "y": 626.4,
@@ -130,13 +130,13 @@
         "button": "left"
       },
       "id": 4,
-      "durationMs": 82
+      "durationMs": 70
     },
     {
       "kind": "click",
       "label": "A A sunny farmers market and spontaneous coffee with friends",
-      "startMs": 8406,
-      "endMs": 8456,
+      "startMs": 8648,
+      "endMs": 8698,
       "point": {
         "x": 1049,
         "y": 450.8,
@@ -168,23 +168,23 @@
     {
       "kind": "screenshot",
       "label": "02-embed-events",
-      "startMs": 16239,
-      "endMs": 16386,
+      "startMs": 16331,
+      "endMs": 16925,
       "data": {
         "slug": "02-embed-events",
         "narrative": "Independent host event readouts updated live",
-        "imageRelPath": "screenshots/02-02-embed-events.png",
+        "imageRelPath": "screenshots/02-02-embed-events.webp",
         "index": 2
       },
       "id": 6,
-      "durationMs": 147
+      "durationMs": 594
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 16386,
-      "endMs": 22786,
-      "durationMs": 6400,
+      "startMs": 16925,
+      "endMs": 23165,
+      "durationMs": 6240,
       "data": {
         "cueIndex": 3,
         "text": "Switching the host theme attribute synchronizes ThemeCAD tokens across every embedded instance instantly.",
@@ -196,8 +196,8 @@
     {
       "kind": "select",
       "label": "host-theme",
-      "startMs": 16386,
-      "endMs": 16422,
+      "startMs": 16925,
+      "endMs": 16954,
       "point": {
         "x": 1377,
         "y": 50.5,
@@ -223,21 +223,21 @@
         "value": "light"
       },
       "id": 8,
-      "durationMs": 36
+      "durationMs": 29
     },
     {
       "kind": "screenshot",
       "label": "03-embed-light-theme",
-      "startMs": 23260,
-      "endMs": 23424,
+      "startMs": 23633,
+      "endMs": 24233,
       "data": {
         "slug": "03-embed-light-theme",
         "narrative": "Host theme switch synced across both embedded components",
-        "imageRelPath": "screenshots/03-03-embed-light-theme.png",
+        "imageRelPath": "screenshots/03-03-embed-light-theme.webp",
         "index": 3
       },
       "id": 9,
-      "durationMs": 164
+      "durationMs": 600
     }
   ]
 }

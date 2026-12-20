@@ -3,8 +3,8 @@
   "slug": "04-flower-poll-share-link",
   "title": "Botanical Personality Poll & Shareable Link",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-14T15:53:11.422Z",
-  "clockOriginEpochMs": 1797263566691,
+  "generatedAt": "2026-12-20T00:53:39.323Z",
+  "clockOriginEpochMs": 1797727993700,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,15 +13,15 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 23120,
-    "rawVideoDurationMs": 22600
+    "durationMs": 23440,
+    "rawVideoDurationMs": 22920
   },
   "segments": {
     "introSplash": null,
     "gameplay": {
       "startMs": 0,
-      "endMs": 23120,
-      "durationMs": 23120,
+      "endMs": 23440,
+      "durationMs": 23440,
       "label": "gameplay"
     },
     "outroSplash": null,
@@ -36,23 +36,23 @@
       {
         "title": "Load Flower Personality Poll",
         "status": "passed",
-        "startMs": 612,
-        "endMs": 6440,
-        "durationMs": 5828
+        "startMs": 590,
+        "endMs": 6695,
+        "durationMs": 6105
       },
       {
         "title": "Complete Weighted Poll Questions",
         "status": "passed",
-        "startMs": 6440,
-        "endMs": 12820,
-        "durationMs": 6380
+        "startMs": 6695,
+        "endMs": 13155,
+        "durationMs": 6460
       },
       {
         "title": "Inspect Winning Archetype Result",
         "status": "passed",
-        "startMs": 12820,
-        "endMs": 20719,
-        "durationMs": 7899
+        "startMs": 13155,
+        "endMs": 21444,
+        "durationMs": 8289
       }
     ]
   },
@@ -60,9 +60,9 @@
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 612,
-      "endMs": 5892,
-      "durationMs": 5280,
+      "startMs": 590,
+      "endMs": 5790,
+      "durationMs": 5200,
       "data": {
         "cueIndex": 1,
         "text": "Cognotik Interview also powers lightweight entertainment polls with weighted trait scoring.",
@@ -74,8 +74,8 @@
     {
       "kind": "click",
       "label": "open-loader-btn",
-      "startMs": 612,
-      "endMs": 691,
+      "startMs": 591,
+      "endMs": 672,
       "point": {
         "x": 316.6,
         "y": 26.8,
@@ -102,13 +102,13 @@
         "button": "left"
       },
       "id": 2,
-      "durationMs": 79
+      "durationMs": 81
     },
     {
       "kind": "click",
       "label": "POLL What Type of Flower Are You? Botanical Personality Poll",
-      "startMs": 692,
-      "endMs": 809,
+      "startMs": 672,
+      "endMs": 788,
       "point": {
         "x": 872.5,
         "y": 427.3,
@@ -134,28 +134,28 @@
         "button": "left"
       },
       "id": 3,
-      "durationMs": 117
+      "durationMs": 116
     },
     {
       "kind": "screenshot",
       "label": "01-poll-start",
-      "startMs": 6362,
-      "endMs": 6440,
+      "startMs": 6256,
+      "endMs": 6695,
       "data": {
         "slug": "01-poll-start",
         "narrative": "Botanical personality poll first question",
-        "imageRelPath": "screenshots/01-01-poll-start.png",
+        "imageRelPath": "screenshots/01-01-poll-start.webp",
         "index": 1
       },
       "id": 4,
-      "durationMs": 78
+      "durationMs": 439
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 6440,
-      "endMs": 12360,
-      "durationMs": 5920,
+      "startMs": 6695,
+      "endMs": 12695,
+      "durationMs": 6000,
       "data": {
         "cueIndex": 2,
         "text": "Each option contributes weights to multiple botanical archetypes while auto-saving your progress locally.",
@@ -167,8 +167,8 @@
     {
       "kind": "click",
       "label": "B Deep focus on a creative side-project with lo-fi music",
-      "startMs": 6441,
-      "endMs": 6499,
+      "startMs": 6695,
+      "endMs": 6738,
       "point": {
         "x": 696,
         "y": 437.1,
@@ -195,13 +195,13 @@
         "button": "left"
       },
       "id": 6,
-      "durationMs": 58
+      "durationMs": 43
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 6499,
-      "endMs": 6538,
+      "startMs": 6738,
+      "endMs": 6787,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -227,13 +227,13 @@
         "button": "left"
       },
       "id": 7,
-      "durationMs": 39
+      "durationMs": 49
     },
     {
       "kind": "click",
       "label": "B Trace the exact root cause quietly until it clicks",
-      "startMs": 6538,
-      "endMs": 6593,
+      "startMs": 6787,
+      "endMs": 6837,
       "point": {
         "x": 696,
         "y": 437.1,
@@ -260,13 +260,13 @@
         "button": "left"
       },
       "id": 8,
-      "durationMs": 55
+      "durationMs": 50
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 6593,
-      "endMs": 6637,
+      "startMs": 6838,
+      "endMs": 6885,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -292,13 +292,13 @@
         "button": "left"
       },
       "id": 9,
-      "durationMs": 44
+      "durationMs": 47
     },
     {
       "kind": "click",
       "label": "B Dark minimalist desk, crisp typography, zero clutter",
-      "startMs": 6637,
-      "endMs": 6692,
+      "startMs": 6885,
+      "endMs": 6939,
       "point": {
         "x": 696,
         "y": 437.1,
@@ -325,13 +325,13 @@
         "button": "left"
       },
       "id": 10,
-      "durationMs": 55
+      "durationMs": 54
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 6692,
-      "endMs": 6740,
+      "startMs": 6939,
+      "endMs": 6986,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -357,13 +357,13 @@
         "button": "left"
       },
       "id": 11,
-      "durationMs": 48
+      "durationMs": 47
     },
     {
       "kind": "click",
       "label": "B Meticulous & Reflective",
-      "startMs": 6740,
-      "endMs": 6791,
+      "startMs": 6986,
+      "endMs": 7039,
       "point": {
         "x": 696,
         "y": 437.1,
@@ -390,13 +390,13 @@
         "button": "left"
       },
       "id": 12,
-      "durationMs": 51
+      "durationMs": 53
     },
     {
       "kind": "click",
       "label": "Finish & Export ✓",
-      "startMs": 6791,
-      "endMs": 6855,
+      "startMs": 7040,
+      "endMs": 7089,
       "point": {
         "x": 1076.7,
         "y": 968.4,
@@ -422,14 +422,14 @@
         "button": "left"
       },
       "id": 13,
-      "durationMs": 64
+      "durationMs": 49
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 12829,
-      "endMs": 20109,
-      "durationMs": 7280,
+      "startMs": 13161,
+      "endMs": 20361,
+      "durationMs": 7200,
       "data": {
         "cueIndex": 3,
         "text": "When finished, the scoring engine deterministically ranks your archetype and lets you share the poll via a compressed URL hash.",
@@ -441,16 +441,16 @@
     {
       "kind": "screenshot",
       "label": "02-poll-result",
-      "startMs": 20581,
-      "endMs": 20719,
+      "startMs": 20828,
+      "endMs": 21444,
       "data": {
         "slug": "02-poll-result",
         "narrative": "Midnight Orchid archetype result card and shareable summary",
-        "imageRelPath": "screenshots/02-02-poll-result.png",
+        "imageRelPath": "screenshots/02-02-poll-result.webp",
         "index": 2
       },
       "id": 15,
-      "durationMs": 138
+      "durationMs": 616
     }
   ]
 }

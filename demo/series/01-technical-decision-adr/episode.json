@@ -3,7 +3,7 @@
   "slug": "01-technical-decision-adr",
   "title": "Technical Decisions & ADR Export",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-14T15:51:14.436Z",
+  "generatedAt": "2026-12-20T00:52:05.212Z",
   "stats": {
     "sectionsTotal": 4,
     "sectionsPassed": 3,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 42,
+    "durationSec": 43.72,
     "cueCount": 5
   },
   "timelineRelPath": "timeline.json",
@@ -34,13 +34,13 @@
         {
           "kind": "screenshot",
           "text": "Technical decision card with pros, cons, and recommendation",
-          "imageRelPath": "screenshots/01-01-decision-intro.png",
+          "imageRelPath": "screenshots/01-01-decision-intro.webp",
           "alt": "Technical decision card with pros, cons, and recommendation"
         },
         {
           "kind": "screenshot",
           "text": "Blind Mode hides recommendation badges to prevent anchoring",
-          "imageRelPath": "screenshots/02-02-blind-mode.png",
+          "imageRelPath": "screenshots/02-02-blind-mode.webp",
           "alt": "Blind Mode hides recommendation badges to prevent anchoring"
         }
       ]
@@ -52,7 +52,7 @@
         {
           "kind": "screenshot",
           "text": "Selected alternative with inline per-option caveat",
-          "imageRelPath": "screenshots/03-03-option-comment.png",
+          "imageRelPath": "screenshots/03-03-option-comment.webp",
           "alt": "Selected alternative with inline per-option caveat"
         }
       ]
@@ -64,13 +64,13 @@
         {
           "kind": "screenshot",
           "text": "Non-exclusive multi-select operational capabilities",
-          "imageRelPath": "screenshots/04-04-multi-select.png",
+          "imageRelPath": "screenshots/04-04-multi-select.webp",
           "alt": "Non-exclusive multi-select operational capabilities"
         },
         {
           "kind": "screenshot",
           "text": "Ready-to-paste ADR Markdown with deviations and caveats",
-          "imageRelPath": "screenshots/05-05-adr-export.png",
+          "imageRelPath": "screenshots/05-05-adr-export.webp",
           "alt": "Ready-to-paste ADR Markdown with deviations and caveats"
         }
       ]

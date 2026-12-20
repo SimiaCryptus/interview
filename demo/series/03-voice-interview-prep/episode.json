@@ -3,7 +3,7 @@
   "slug": "03-voice-interview-prep",
   "title": "Interview Prep, Speech Controls & Rubric",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-14T15:52:39.228Z",
+  "generatedAt": "2026-12-20T00:53:13.634Z",
   "stats": {
     "sectionsTotal": 4,
     "sectionsPassed": 3,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 30.92,
+    "durationSec": 32.04,
     "cueCount": 4
   },
   "timelineRelPath": "timeline.json",
@@ -34,7 +34,7 @@
         {
           "kind": "screenshot",
           "text": "Speech bar with TTS read-aloud, rate selector, and voice command controls",
-          "imageRelPath": "screenshots/01-01-speech-bar.png",
+          "imageRelPath": "screenshots/01-01-speech-bar.webp",
           "alt": "Speech bar with TTS read-aloud, rate selector, and voice command controls"
         }
       ]
@@ -46,7 +46,7 @@
         {
           "kind": "screenshot",
           "text": "Freeform system design draft with self-check rubric revealed",
-          "imageRelPath": "screenshots/02-02-rubric-check.png",
+          "imageRelPath": "screenshots/02-02-rubric-check.webp",
           "alt": "Freeform system design draft with self-check rubric revealed"
         }
       ]
@@ -58,7 +58,7 @@
         {
           "kind": "screenshot",
           "text": "Completed interview prep transcript ready for coaching agent",
-          "imageRelPath": "screenshots/03-03-prep-transcript.png",
+          "imageRelPath": "screenshots/03-03-prep-transcript.webp",
           "alt": "Completed interview prep transcript ready for coaching agent"
         }
       ]

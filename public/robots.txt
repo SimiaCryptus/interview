@@ -1,0 +1,3 @@
+# robots.txt for Cognotik Interview (https://interview.cognotik.com)
+User-agent: *
+Allow: /

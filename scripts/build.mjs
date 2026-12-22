@@ -46,12 +46,14 @@ for (const target of copyTargets) {
   }
 }
 
-// Mirror root favicon/manifest/sw files so both `./sw.js` and `./public/*` work
+// Mirror root favicon/manifest/robots/sw files so both `./sw.js`, `./robots.txt`, and `./public/*` work
 for (const pubFile of [
+  'favicon.ico',
   'favicon.svg',
   'favicon-32.png',
   'apple-touch-icon.png',
   'manifest.webmanifest',
+  'robots.txt',
 ]) {
   const srcPath = path.join(root, 'public', pubFile);
   if (existsSync(srcPath)) {

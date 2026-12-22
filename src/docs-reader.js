@@ -293,8 +293,9 @@ if (themeSelect) {
 }
 
 async function loadDoc() {
+  const pathMatch = location.pathname.match(/^\/docs\/([^/]+)\/?$/);
   const params = new URLSearchParams(location.search);
-  const requested = (params.get('doc') || 'onboarding').toLowerCase();
+  const requested = ((pathMatch && pathMatch[1]) || params.get('doc') || 'onboarding').toLowerCase();
   const entry = DOCS_CATALOG.find((d) => d.id === requested) ?? DOCS_CATALOG[0];
 
   // Render sidebar
@@ -308,14 +309,15 @@ async function loadDoc() {
     for (const item of DOCS_CATALOG) {
       const a = document.createElement('a');
       a.className = `docs-nav-link ${item.id === entry.id ? 'active' : ''}`;
-      a.href = `./docs.html?doc=${item.id}`;
+      a.href = `/docs/${item.id}/`;
       a.textContent = item.title;
       nav.appendChild(a);
     }
   }
 
+  const fileUrl = entry.file.startsWith('./') ? '/' + entry.file.slice(2) : entry.file;
   const rawLink = /** @type {HTMLAnchorElement | null} */ (document.getElementById('raw-md-link'));
-  if (rawLink) rawLink.href = entry.file;
+  if (rawLink) rawLink.href = fileUrl;
 
   const badge = document.getElementById('doc-file-badge');
   if (badge) badge.textContent = entry.file.replace('./', '');
@@ -325,7 +327,7 @@ async function loadDoc() {
   const body = document.getElementById('doc-body');
   if (!body) return;
   try {
-    const res = await fetch(entry.file);
+    const res = await fetch(fileUrl);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const md = await res.text();
     body.textContent = '';

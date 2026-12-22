@@ -295,7 +295,11 @@ if (themeSelect) {
 async function loadDoc() {
   const pathMatch = location.pathname.match(/^\/docs\/([^/]+)\/?$/);
   const params = new URLSearchParams(location.search);
-  const requested = ((pathMatch && pathMatch[1]) || params.get('doc') || 'onboarding').toLowerCase();
+  const requested = (
+    (pathMatch && pathMatch[1]) ||
+    params.get('doc') ||
+    'onboarding'
+  ).toLowerCase();
   const entry = DOCS_CATALOG.find((d) => d.id === requested) ?? DOCS_CATALOG[0];
 
   // Render sidebar

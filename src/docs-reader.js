@@ -23,7 +23,7 @@ const DOC_IDS = new Set(DOCS_CATALOG.map((d) => d.id));
 function resolveDocHref(href) {
   const m = href.match(/^(?:\.\/)?([a-z0-9-]+)\.md(#.*)?$/i);
   if (m && DOC_IDS.has(m[1].toLowerCase())) {
-    return `./docs.html?doc=${m[1].toLowerCase()}${m[2] || ''}`;
+    return `/docs/${m[1].toLowerCase()}/${m[2] || ''}`;
   }
   return href;
 }

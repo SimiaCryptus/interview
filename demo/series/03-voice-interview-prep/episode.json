@@ -3,7 +3,7 @@
   "slug": "03-voice-interview-prep",
   "title": "Interview Prep, Speech Controls & Rubric",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-20T00:53:13.634Z",
+  "generatedAt": "2026-12-25T05:05:54.128Z",
   "stats": {
     "sectionsTotal": 4,
     "sectionsPassed": 3,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 32.04,
+    "durationSec": 32.08,
     "cueCount": 4
   },
   "timelineRelPath": "timeline.json",

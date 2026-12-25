@@ -3,8 +3,8 @@
   "slug": "04-flower-poll-share-link",
   "title": "Botanical Personality Poll & Shareable Link",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-20T00:53:39.323Z",
-  "clockOriginEpochMs": 1797727993700,
+  "generatedAt": "2026-12-25T05:06:19.914Z",
+  "clockOriginEpochMs": 1798175154203,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -36,23 +36,23 @@
       {
         "title": "Load Flower Personality Poll",
         "status": "passed",
-        "startMs": 590,
-        "endMs": 6695,
+        "startMs": 630,
+        "endMs": 6735,
         "durationMs": 6105
       },
       {
         "title": "Complete Weighted Poll Questions",
         "status": "passed",
-        "startMs": 6695,
-        "endMs": 13155,
+        "startMs": 6735,
+        "endMs": 13195,
         "durationMs": 6460
       },
       {
         "title": "Inspect Winning Archetype Result",
         "status": "passed",
-        "startMs": 13155,
-        "endMs": 21444,
-        "durationMs": 8289
+        "startMs": 13195,
+        "endMs": 21451,
+        "durationMs": 8256
       }
     ]
   },
@@ -60,8 +60,8 @@
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 590,
-      "endMs": 5790,
+      "startMs": 630,
+      "endMs": 5830,
       "durationMs": 5200,
       "data": {
         "cueIndex": 1,
@@ -74,8 +74,8 @@
     {
       "kind": "click",
       "label": "open-loader-btn",
-      "startMs": 591,
-      "endMs": 672,
+      "startMs": 630,
+      "endMs": 734,
       "point": {
         "x": 316.6,
         "y": 26.8,
@@ -102,13 +102,13 @@
         "button": "left"
       },
       "id": 2,
-      "durationMs": 81
+      "durationMs": 104
     },
     {
       "kind": "click",
       "label": "POLL What Type of Flower Are You? Botanical Personality Poll",
-      "startMs": 672,
-      "endMs": 788,
+      "startMs": 734,
+      "endMs": 856,
       "point": {
         "x": 872.5,
         "y": 427.3,
@@ -134,13 +134,13 @@
         "button": "left"
       },
       "id": 3,
-      "durationMs": 116
+      "durationMs": 122
     },
     {
       "kind": "screenshot",
       "label": "01-poll-start",
-      "startMs": 6256,
-      "endMs": 6695,
+      "startMs": 6309,
+      "endMs": 6735,
       "data": {
         "slug": "01-poll-start",
         "narrative": "Botanical personality poll first question",
@@ -148,13 +148,13 @@
         "index": 1
       },
       "id": 4,
-      "durationMs": 439
+      "durationMs": 426
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 6695,
-      "endMs": 12695,
+      "startMs": 6735,
+      "endMs": 12735,
       "durationMs": 6000,
       "data": {
         "cueIndex": 2,
@@ -167,8 +167,8 @@
     {
       "kind": "click",
       "label": "B Deep focus on a creative side-project with lo-fi music",
-      "startMs": 6695,
-      "endMs": 6738,
+      "startMs": 6735,
+      "endMs": 6799,
       "point": {
         "x": 696,
         "y": 437.1,
@@ -195,13 +195,13 @@
         "button": "left"
       },
       "id": 6,
-      "durationMs": 43
+      "durationMs": 64
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 6738,
-      "endMs": 6787,
+      "startMs": 6799,
+      "endMs": 6845,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -227,13 +227,13 @@
         "button": "left"
       },
       "id": 7,
-      "durationMs": 49
+      "durationMs": 46
     },
     {
       "kind": "click",
       "label": "B Trace the exact root cause quietly until it clicks",
-      "startMs": 6787,
-      "endMs": 6837,
+      "startMs": 6845,
+      "endMs": 6902,
       "point": {
         "x": 696,
         "y": 437.1,
@@ -260,13 +260,13 @@
         "button": "left"
       },
       "id": 8,
-      "durationMs": 50
+      "durationMs": 57
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 6838,
-      "endMs": 6885,
+      "startMs": 6902,
+      "endMs": 6943,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -292,13 +292,13 @@
         "button": "left"
       },
       "id": 9,
-      "durationMs": 47
+      "durationMs": 41
     },
     {
       "kind": "click",
       "label": "B Dark minimalist desk, crisp typography, zero clutter",
-      "startMs": 6885,
-      "endMs": 6939,
+      "startMs": 6943,
+      "endMs": 6995,
       "point": {
         "x": 696,
         "y": 437.1,
@@ -325,13 +325,13 @@
         "button": "left"
       },
       "id": 10,
-      "durationMs": 54
+      "durationMs": 52
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 6939,
-      "endMs": 6986,
+      "startMs": 6995,
+      "endMs": 7044,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -357,13 +357,13 @@
         "button": "left"
       },
       "id": 11,
-      "durationMs": 47
+      "durationMs": 49
     },
     {
       "kind": "click",
       "label": "B Meticulous & Reflective",
-      "startMs": 6986,
-      "endMs": 7039,
+      "startMs": 7044,
+      "endMs": 7096,
       "point": {
         "x": 696,
         "y": 437.1,
@@ -390,13 +390,13 @@
         "button": "left"
       },
       "id": 12,
-      "durationMs": 53
+      "durationMs": 52
     },
     {
       "kind": "click",
       "label": "Finish & Export ✓",
-      "startMs": 7040,
-      "endMs": 7089,
+      "startMs": 7097,
+      "endMs": 7148,
       "point": {
         "x": 1076.7,
         "y": 968.4,
@@ -422,13 +422,13 @@
         "button": "left"
       },
       "id": 13,
-      "durationMs": 49
+      "durationMs": 51
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 13161,
-      "endMs": 20361,
+      "startMs": 13202,
+      "endMs": 20402,
       "durationMs": 7200,
       "data": {
         "cueIndex": 3,
@@ -441,8 +441,8 @@
     {
       "kind": "screenshot",
       "label": "02-poll-result",
-      "startMs": 20828,
-      "endMs": 21444,
+      "startMs": 20871,
+      "endMs": 21451,
       "data": {
         "slug": "02-poll-result",
         "narrative": "Midnight Orchid archetype result card and shareable summary",
@@ -450,7 +450,7 @@
         "index": 2
       },
       "id": 15,
-      "durationMs": 616
+      "durationMs": 580
     }
   ]
 }

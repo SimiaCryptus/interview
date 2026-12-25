@@ -1,18 +1,18 @@
 WEBVTT
 
 1
-00:00:00.614 --> 00:00:06.854
+00:00:00.611 --> 00:00:06.851
 Load the built-in Web Platform quiz to rehearse technical knowledge with live per-question countdown timers.
 
 2
-00:00:07.751 --> 00:00:14.231
+00:00:07.767 --> 00:00:14.247
 Selecting an answer in quiz mode can reveal immediate explanations while tracking response time and revisions.
 
 3
-00:00:15.169 --> 00:00:21.089
+00:00:15.208 --> 00:00:21.128
 Multi-select quiz questions enforce maximum selection bounds and grade exact option sets.
 
 4
-00:00:22.146 --> 00:00:28.546
+00:00:22.186 --> 00:00:28.586
 At the end, review your graded percentage score and copy the full timed JSON or Markdown breakdown.
 

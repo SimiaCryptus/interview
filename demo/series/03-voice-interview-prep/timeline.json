@@ -3,8 +3,8 @@
   "slug": "03-voice-interview-prep",
   "title": "Interview Prep, Speech Controls & Rubric",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-20T00:53:13.633Z",
-  "clockOriginEpochMs": 1797727959233,
+  "generatedAt": "2026-12-25T05:05:54.127Z",
+  "clockOriginEpochMs": 1798175119288,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,15 +13,15 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 32040,
-    "rawVideoDurationMs": 31520
+    "durationMs": 32080,
+    "rawVideoDurationMs": 31560
   },
   "segments": {
     "introSplash": null,
     "gameplay": {
       "startMs": 0,
-      "endMs": 32040,
-      "durationMs": 32040,
+      "endMs": 32080,
+      "durationMs": 32080,
       "label": "gameplay"
     },
     "outroSplash": null,
@@ -36,22 +36,22 @@
       {
         "title": "Load Mock Interview & Open Speech Bar",
         "status": "passed",
-        "startMs": 595,
-        "endMs": 15196,
-        "durationMs": 14601
+        "startMs": 601,
+        "endMs": 15215,
+        "durationMs": 14614
       },
       {
         "title": "Draft Response & Reveal Self-Check Rubric",
         "status": "passed",
-        "startMs": 15196,
-        "endMs": 23284,
-        "durationMs": 8088
+        "startMs": 15215,
+        "endMs": 23388,
+        "durationMs": 8173
       },
       {
         "title": "Confidence Rating & Transcript Export",
         "status": "passed",
-        "startMs": 23284,
-        "endMs": 30073,
+        "startMs": 23388,
+        "endMs": 30177,
         "durationMs": 6789
       }
     ]
@@ -60,8 +60,8 @@
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 595,
-      "endMs": 6995,
+      "startMs": 601,
+      "endMs": 7001,
       "durationMs": 6400,
       "data": {
         "cueIndex": 1,
@@ -74,8 +74,8 @@
     {
       "kind": "click",
       "label": "open-loader-btn",
-      "startMs": 595,
-      "endMs": 693,
+      "startMs": 602,
+      "endMs": 705,
       "point": {
         "x": 316.6,
         "y": 26.8,
@@ -102,13 +102,13 @@
         "button": "left"
       },
       "id": 2,
-      "durationMs": 98
+      "durationMs": 103
     },
     {
       "kind": "click",
       "label": "PREP Staff Engineer System Design Rehearsal Voice & Text Mock Interview",
-      "startMs": 693,
-      "endMs": 827,
+      "startMs": 705,
+      "endMs": 837,
       "point": {
         "x": 567.5,
         "y": 427.3,
@@ -134,13 +134,13 @@
         "button": "left"
       },
       "id": 3,
-      "durationMs": 134
+      "durationMs": 132
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 7459,
-      "endMs": 14099,
+      "startMs": 7465,
+      "endMs": 14105,
       "durationMs": 6640,
       "data": {
         "cueIndex": 2,
@@ -153,8 +153,8 @@
     {
       "kind": "click",
       "label": "🎙 Speech",
-      "startMs": 7459,
-      "endMs": 7508,
+      "startMs": 7465,
+      "endMs": 7515,
       "point": {
         "x": 1003.4,
         "y": 108.2,
@@ -180,13 +180,13 @@
         "button": "left"
       },
       "id": 5,
-      "durationMs": 49
+      "durationMs": 50
     },
     {
       "kind": "screenshot",
       "label": "01-speech-bar",
-      "startMs": 14564,
-      "endMs": 15196,
+      "startMs": 14577,
+      "endMs": 15215,
       "data": {
         "slug": "01-speech-bar",
         "narrative": "Speech bar with TTS read-aloud, rate selector, and voice command controls",
@@ -194,13 +194,13 @@
         "index": 1
       },
       "id": 6,
-      "durationMs": 632
+      "durationMs": 638
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 15196,
-      "endMs": 22156,
+      "startMs": 15215,
+      "endMs": 22175,
       "durationMs": 6960,
       "data": {
         "cueIndex": 3,
@@ -213,8 +213,8 @@
     {
       "kind": "type",
       "label": "type",
-      "startMs": 15197,
-      "endMs": 15223,
+      "startMs": 15215,
+      "endMs": 15239,
       "point": {
         "x": 698.9,
         "y": 1392.3,
@@ -239,13 +239,13 @@
         "text": "Use regional Redis clusters with atomic Lua token buckets and local edge fallback quotas."
       },
       "id": 8,
-      "durationMs": 26
+      "durationMs": 24
     },
     {
       "kind": "click",
       "label": "Reveal Self-Check Rubric",
-      "startMs": 15223,
-      "endMs": 15290,
+      "startMs": 15240,
+      "endMs": 15296,
       "point": {
         "x": 425.4,
         "y": 778,
@@ -271,13 +271,13 @@
         "button": "left"
       },
       "id": 9,
-      "durationMs": 67
+      "durationMs": 56
     },
     {
       "kind": "screenshot",
       "label": "02-rubric-check",
-      "startMs": 22623,
-      "endMs": 23284,
+      "startMs": 22649,
+      "endMs": 23388,
       "data": {
         "slug": "02-rubric-check",
         "narrative": "Freeform system design draft with self-check rubric revealed",
@@ -285,13 +285,13 @@
         "index": 2
       },
       "id": 10,
-      "durationMs": 661
+      "durationMs": 739
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 23284,
-      "endMs": 23356,
+      "startMs": 23389,
+      "endMs": 23427,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -317,13 +317,13 @@
         "button": "left"
       },
       "id": 11,
-      "durationMs": 72
+      "durationMs": 38
     },
     {
       "kind": "click",
       "label": "A Fail-open with local in-memory fallback limits Preserves customer availability",
-      "startMs": 23356,
-      "endMs": 23408,
+      "startMs": 23427,
+      "endMs": 23485,
       "point": {
         "x": 696,
         "y": 496.6,
@@ -350,13 +350,13 @@
         "button": "left"
       },
       "id": 12,
-      "durationMs": 52
+      "durationMs": 58
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 23408,
-      "endMs": 23453,
+      "startMs": 23485,
+      "endMs": 23526,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -382,13 +382,13 @@
         "button": "left"
       },
       "id": 13,
-      "durationMs": 45
+      "durationMs": 41
     },
     {
       "kind": "click",
       "label": "4",
-      "startMs": 23453,
-      "endMs": 23506,
+      "startMs": 23526,
+      "endMs": 23580,
       "point": {
         "x": 619.8,
         "y": 482.5,
@@ -415,13 +415,13 @@
         "button": "left"
       },
       "id": 14,
-      "durationMs": 53
+      "durationMs": 54
     },
     {
       "kind": "click",
       "label": "Finish & Export ✓",
-      "startMs": 23506,
-      "endMs": 23556,
+      "startMs": 23580,
+      "endMs": 23629,
       "point": {
         "x": 1076.7,
         "y": 968.4,
@@ -447,13 +447,13 @@
         "button": "left"
       },
       "id": 15,
-      "durationMs": 50
+      "durationMs": 49
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 23563,
-      "endMs": 29003,
+      "startMs": 23637,
+      "endMs": 29077,
       "durationMs": 5440,
       "data": {
         "cueIndex": 4,
@@ -466,8 +466,8 @@
     {
       "kind": "screenshot",
       "label": "03-prep-transcript",
-      "startMs": 29465,
-      "endMs": 30073,
+      "startMs": 29546,
+      "endMs": 30177,
       "data": {
         "slug": "03-prep-transcript",
         "narrative": "Completed interview prep transcript ready for coaching agent",
@@ -475,7 +475,7 @@
         "index": 3
       },
       "id": 17,
-      "durationMs": 608
+      "durationMs": 631
     }
   ]
 }

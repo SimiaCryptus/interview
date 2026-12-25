@@ -3,8 +3,8 @@
   "slug": "01-technical-decision-adr",
   "title": "Technical Decisions & ADR Export",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-20T00:52:05.210Z",
-  "clockOriginEpochMs": 1797727878498,
+  "generatedAt": "2026-12-25T05:04:45.464Z",
+  "clockOriginEpochMs": 1798175037889,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,15 +13,15 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 43720,
-    "rawVideoDurationMs": 43200
+    "durationMs": 43880,
+    "rawVideoDurationMs": 43360
   },
   "segments": {
     "introSplash": null,
     "gameplay": {
       "startMs": 0,
-      "endMs": 43720,
-      "durationMs": 43720,
+      "endMs": 43880,
+      "durationMs": 43880,
       "label": "gameplay"
     },
     "outroSplash": null,
@@ -36,23 +36,23 @@
       {
         "title": "Review Recommended Decision & Blind Mode",
         "status": "passed",
-        "startMs": 683,
-        "endMs": 17758,
-        "durationMs": 17075
+        "startMs": 695,
+        "endMs": 17865,
+        "durationMs": 17170
       },
       {
         "title": "Select Alternative & Add Per-Option Caveat",
         "status": "passed",
-        "startMs": 17758,
-        "endMs": 25210,
-        "durationMs": 7452
+        "startMs": 17865,
+        "endMs": 25346,
+        "durationMs": 7481
       },
       {
         "title": "Multi-Select Capabilities & Export ADR",
         "status": "passed",
-        "startMs": 25210,
-        "endMs": 41704,
-        "durationMs": 16494
+        "startMs": 25346,
+        "endMs": 41980,
+        "durationMs": 16634
       }
     ]
   },
@@ -60,8 +60,8 @@
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 725,
-      "endMs": 9845,
+      "startMs": 738,
+      "endMs": 9858,
       "durationMs": 9120,
       "data": {
         "cueIndex": 1,
@@ -74,8 +74,8 @@
     {
       "kind": "screenshot",
       "label": "01-decision-intro",
-      "startMs": 10327,
-      "endMs": 10822,
+      "startMs": 10340,
+      "endMs": 10879,
       "data": {
         "slug": "01-decision-intro",
         "narrative": "Technical decision card with pros, cons, and recommendation",
@@ -83,13 +83,13 @@
         "index": 1
       },
       "id": 2,
-      "durationMs": 495
+      "durationMs": 539
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 10822,
-      "endMs": 16822,
+      "startMs": 10879,
+      "endMs": 16879,
       "durationMs": 6000,
       "data": {
         "cueIndex": 2,
@@ -102,8 +102,8 @@
     {
       "kind": "click",
       "label": "👁 Blind Mode",
-      "startMs": 10822,
-      "endMs": 10895,
+      "startMs": 10880,
+      "endMs": 10969,
       "point": {
         "x": 809.8,
         "y": 108.2,
@@ -129,13 +129,13 @@
         "button": "left"
       },
       "id": 4,
-      "durationMs": 73
+      "durationMs": 89
     },
     {
       "kind": "screenshot",
       "label": "02-blind-mode",
-      "startMs": 17286,
-      "endMs": 17724,
+      "startMs": 17341,
+      "endMs": 17798,
       "data": {
         "slug": "02-blind-mode",
         "narrative": "Blind Mode hides recommendation badges to prevent anchoring",
@@ -143,13 +143,13 @@
         "index": 2
       },
       "id": 5,
-      "durationMs": 438
+      "durationMs": 457
     },
     {
       "kind": "click",
       "label": "🙈 Blind Mode On",
-      "startMs": 17724,
-      "endMs": 17757,
+      "startMs": 17798,
+      "endMs": 17864,
       "point": {
         "x": 797.7,
         "y": 108.2,
@@ -175,13 +175,13 @@
         "button": "left"
       },
       "id": 6,
-      "durationMs": 33
+      "durationMs": 66
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 17758,
-      "endMs": 24238,
+      "startMs": 17865,
+      "endMs": 24345,
       "durationMs": 6480,
       "data": {
         "cueIndex": 3,
@@ -194,8 +194,8 @@
     {
       "kind": "click",
       "label": "B Eventual Consistency + Idempotent Sagas Maximum local write availability; requ",
-      "startMs": 17758,
-      "endMs": 17827,
+      "startMs": 17865,
+      "endMs": 17944,
       "point": {
         "x": 696,
         "y": 648.2,
@@ -222,13 +222,13 @@
         "button": "left"
       },
       "id": 8,
-      "durationMs": 69
+      "durationMs": 79
     },
     {
       "kind": "click",
       "label": "Comment on Strong ACID (Serializable / Snapshot)",
-      "startMs": 17828,
-      "endMs": 17897,
+      "startMs": 17944,
+      "endMs": 18018,
       "point": {
         "x": 1079.6,
         "y": 470.8,
@@ -255,13 +255,13 @@
         "button": "left"
       },
       "id": 9,
-      "durationMs": 69
+      "durationMs": 74
     },
     {
       "kind": "type",
       "label": "Comment for Strong ACID (Serializable / Snapshot)",
-      "startMs": 17897,
-      "endMs": 17931,
+      "startMs": 18018,
+      "endMs": 18056,
       "point": {
         "x": 720.5,
         "y": 592.5,
@@ -287,13 +287,13 @@
         "text": "40-80ms cross-region RTT breaks our p99 checkout SLA."
       },
       "id": 10,
-      "durationMs": 34
+      "durationMs": 38
     },
     {
       "kind": "screenshot",
       "label": "03-option-comment",
-      "startMs": 24707,
-      "endMs": 25210,
+      "startMs": 24809,
+      "endMs": 25346,
       "data": {
         "slug": "03-option-comment",
         "narrative": "Selected alternative with inline per-option caveat",
@@ -301,13 +301,13 @@
         "index": 3
       },
       "id": 11,
-      "durationMs": 503
+      "durationMs": 537
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 25210,
-      "endMs": 25280,
+      "startMs": 25346,
+      "endMs": 25419,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -333,13 +333,13 @@
         "button": "left"
       },
       "id": 12,
-      "durationMs": 70
+      "durationMs": 73
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 25280,
-      "endMs": 32400,
+      "startMs": 25419,
+      "endMs": 32539,
       "durationMs": 7120,
       "data": {
         "cueIndex": 4,
@@ -352,8 +352,8 @@
     {
       "kind": "click",
       "label": "A Point-in-time recovery (PITR) ★ Recommended Why: Required for SOC2 incident re",
-      "startMs": 25280,
-      "endMs": 25330,
+      "startMs": 25419,
+      "endMs": 25467,
       "point": {
         "x": 696,
         "y": 455.8,
@@ -380,13 +380,13 @@
         "button": "left"
       },
       "id": 14,
-      "durationMs": 50
+      "durationMs": 48
     },
     {
       "kind": "click",
       "label": "B Change Data Capture (CDC) stream Feeds search index and analytics warehouse.",
-      "startMs": 25330,
-      "endMs": 25374,
+      "startMs": 25467,
+      "endMs": 25515,
       "point": {
         "x": 696,
         "y": 541.9,
@@ -413,13 +413,13 @@
         "button": "left"
       },
       "id": 15,
-      "durationMs": 44
+      "durationMs": 48
     },
     {
       "kind": "screenshot",
       "label": "04-multi-select",
-      "startMs": 32864,
-      "endMs": 33308,
+      "startMs": 33002,
+      "endMs": 33496,
       "data": {
         "slug": "04-multi-select",
         "narrative": "Non-exclusive multi-select operational capabilities",
@@ -427,13 +427,13 @@
         "index": 4
       },
       "id": 16,
-      "durationMs": 444
+      "durationMs": 494
     },
     {
       "kind": "click",
       "label": "Next →",
-      "startMs": 33308,
-      "endMs": 33342,
+      "startMs": 33496,
+      "endMs": 33532,
       "point": {
         "x": 1111.4,
         "y": 968.4,
@@ -459,13 +459,13 @@
         "button": "left"
       },
       "id": 17,
-      "durationMs": 34
+      "durationMs": 36
     },
     {
       "kind": "click",
       "label": "Finish & Export ✓",
-      "startMs": 33342,
-      "endMs": 33424,
+      "startMs": 33532,
+      "endMs": 33638,
       "point": {
         "x": 1076.7,
         "y": 968.4,
@@ -491,13 +491,13 @@
         "button": "left"
       },
       "id": 18,
-      "durationMs": 82
+      "durationMs": 106
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 33437,
-      "endMs": 40637,
+      "startMs": 33651,
+      "endMs": 40851,
       "durationMs": 7200,
       "data": {
         "cueIndex": 5,
@@ -510,8 +510,8 @@
     {
       "kind": "screenshot",
       "label": "05-adr-export",
-      "startMs": 41108,
-      "endMs": 41704,
+      "startMs": 41322,
+      "endMs": 41980,
       "data": {
         "slug": "05-adr-export",
         "narrative": "Ready-to-paste ADR Markdown with deviations and caveats",
@@ -519,7 +519,7 @@
         "index": 5
       },
       "id": 20,
-      "durationMs": 596
+      "durationMs": 658
     }
   ]
 }

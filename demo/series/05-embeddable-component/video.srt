@@ -1,12 +1,12 @@
 1
-00:00:00,618 --> 00:00:07,498
+00:00:00,658 --> 00:00:07,538
 Cognotik Interview ships as a reusable Shadow DOM Web Component that embeds cleanly on any third-party page.
 
 2
-00:00:08,578 --> 00:00:15,858
+00:00:08,632 --> 00:00:15,912
 Two independent instances run side-by-side without state collisions, emitting live JSON events back to the host page.
 
 3
-00:00:16,925 --> 00:00:23,165
+00:00:16,994 --> 00:00:23,234
 Switching the host theme attribute synchronizes ThemeCAD tokens across every embedded instance instantly.
 

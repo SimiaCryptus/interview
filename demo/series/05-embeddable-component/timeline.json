@@ -3,8 +3,8 @@
   "slug": "05-embeddable-component",
   "title": "Embeddable Web Component & Host Theme Sync",
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-20T00:54:06.569Z",
-  "clockOriginEpochMs": 1797728019390,
+  "generatedAt": "2026-12-25T05:06:47.107Z",
+  "clockOriginEpochMs": 1798175179979,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,15 +13,15 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 25800,
-    "rawVideoDurationMs": 25280
+    "durationMs": 25640,
+    "rawVideoDurationMs": 25120
   },
   "segments": {
     "introSplash": null,
     "gameplay": {
       "startMs": 0,
-      "endMs": 25800,
-      "durationMs": 25800,
+      "endMs": 25640,
+      "durationMs": 25640,
       "label": "gameplay"
     },
     "outroSplash": null,
@@ -36,23 +36,23 @@
       {
         "title": "Load Multi-Instance Host Page",
         "status": "passed",
-        "startMs": 586,
-        "endMs": 8578,
-        "durationMs": 7992
+        "startMs": 613,
+        "endMs": 8632,
+        "durationMs": 8019
       },
       {
         "title": "Interact Independently & Observe Live Host State",
         "status": "passed",
-        "startMs": 8578,
-        "endMs": 16925,
-        "durationMs": 8347
+        "startMs": 8632,
+        "endMs": 16994,
+        "durationMs": 8362
       },
       {
         "title": "Synchronize Host Theme",
         "status": "passed",
-        "startMs": 16925,
-        "endMs": 24233,
-        "durationMs": 7308
+        "startMs": 16994,
+        "endMs": 24347,
+        "durationMs": 7353
       }
     ]
   },
@@ -60,8 +60,8 @@
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 618,
-      "endMs": 7498,
+      "startMs": 658,
+      "endMs": 7538,
       "durationMs": 6880,
       "data": {
         "cueIndex": 1,
@@ -74,8 +74,8 @@
     {
       "kind": "screenshot",
       "label": "01-embed-initial",
-      "startMs": 7962,
-      "endMs": 8578,
+      "startMs": 8008,
+      "endMs": 8632,
       "data": {
         "slug": "01-embed-initial",
         "narrative": "Two isolated <cognotik-interview> instances on one host page",
@@ -83,13 +83,13 @@
         "index": 1
       },
       "id": 2,
-      "durationMs": 616
+      "durationMs": 624
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 8578,
-      "endMs": 15858,
+      "startMs": 8632,
+      "endMs": 15912,
       "durationMs": 7280,
       "data": {
         "cueIndex": 2,
@@ -102,8 +102,8 @@
     {
       "kind": "click",
       "label": "A Strong ACID (Serializable / Snapshot) ★ Recommended Zero overselling; slightly",
-      "startMs": 8578,
-      "endMs": 8648,
+      "startMs": 8633,
+      "endMs": 8705,
       "point": {
         "x": 343,
         "y": 626.4,
@@ -130,13 +130,13 @@
         "button": "left"
       },
       "id": 4,
-      "durationMs": 70
+      "durationMs": 72
     },
     {
       "kind": "click",
       "label": "A A sunny farmers market and spontaneous coffee with friends",
-      "startMs": 8648,
-      "endMs": 8698,
+      "startMs": 8705,
+      "endMs": 8754,
       "point": {
         "x": 1049,
         "y": 450.8,
@@ -163,13 +163,13 @@
         "button": "left"
       },
       "id": 5,
-      "durationMs": 50
+      "durationMs": 49
     },
     {
       "kind": "screenshot",
       "label": "02-embed-events",
-      "startMs": 16331,
-      "endMs": 16925,
+      "startMs": 16392,
+      "endMs": 16994,
       "data": {
         "slug": "02-embed-events",
         "narrative": "Independent host event readouts updated live",
@@ -177,13 +177,13 @@
         "index": 2
       },
       "id": 6,
-      "durationMs": 594
+      "durationMs": 602
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 16925,
-      "endMs": 23165,
+      "startMs": 16994,
+      "endMs": 23234,
       "durationMs": 6240,
       "data": {
         "cueIndex": 3,
@@ -196,8 +196,8 @@
     {
       "kind": "select",
       "label": "host-theme",
-      "startMs": 16925,
-      "endMs": 16954,
+      "startMs": 16994,
+      "endMs": 17026,
       "point": {
         "x": 1377,
         "y": 50.5,
@@ -223,13 +223,13 @@
         "value": "light"
       },
       "id": 8,
-      "durationMs": 29
+      "durationMs": 32
     },
     {
       "kind": "screenshot",
       "label": "03-embed-light-theme",
-      "startMs": 23633,
-      "endMs": 24233,
+      "startMs": 23710,
+      "endMs": 24347,
       "data": {
         "slug": "03-embed-light-theme",
         "narrative": "Host theme switch synced across both embedded components",
@@ -237,7 +237,7 @@
         "index": 3
       },
       "id": 9,
-      "durationMs": 600
+      "durationMs": 637
     }
   ]
 }

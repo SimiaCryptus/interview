@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "projectName": "Cognotik Interview",
-  "generatedAt": "2026-12-20T00:54:06.741Z",
+  "generatedAt": "2026-12-25T05:06:47.267Z",
   "episodes": [
     {
       "slug": "01-technical-decision-adr",
       "title": "Technical Decisions & ADR Export",
-      "duration": "43.7s",
-      "durationSec": 43.72,
+      "duration": "43.9s",
+      "durationSec": 43.88,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -21,7 +21,7 @@
       "slug": "02-timed-knowledge-quiz",
       "title": "Timed Knowledge Quiz & Grading",
       "duration": "31.6s",
-      "durationSec": 31.56,
+      "durationSec": 31.64,
       "provider": "elevenlabs",
       "cueCount": 4,
       "hasVideo": true,
@@ -34,8 +34,8 @@
     {
       "slug": "03-voice-interview-prep",
       "title": "Interview Prep, Speech Controls & Rubric",
-      "duration": "32.0s",
-      "durationSec": 32.04,
+      "duration": "32.1s",
+      "durationSec": 32.08,
       "provider": "elevenlabs",
       "cueCount": 4,
       "hasVideo": true,
@@ -62,8 +62,8 @@
     {
       "slug": "05-embeddable-component",
       "title": "Embeddable Web Component & Host Theme Sync",
-      "duration": "25.8s",
-      "durationSec": 25.8,
+      "duration": "25.6s",
+      "durationSec": 25.64,
       "provider": "elevenlabs",
       "cueCount": 3,
       "hasVideo": true,

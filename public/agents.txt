@@ -1,0 +1,29 @@
+# Cognotik Interview — Agent Guide
+
+> Local-first interactive questionnaire, timed quiz, decision matrix, and voice interview workbench designed for Agent-Human-Agent workflows. Collect structured human answers via a zero-dependency Node.js CLI or browser link with JSON/Markdown/ADR export.
+
+## Agent Onboarding
+
+- [Agent Onboarding & Authoring Guide (Markdown)](https://interview.cognotik.com/docs/onboarding.md): Recommended local CLI workflow, authoring questionnaires/quizzes/decision matrices, branching logic, and response handling.
+- [Agent Onboarding & Authoring Guide (HTML)](https://interview.cognotik.com/docs/onboarding.html): Rendered HTML version of the agent onboarding guide.
+- [Documentation Reader](https://interview.cognotik.com/docs.html): Interactive browser reader for all Cognotik Interview docs.
+
+## Agent Entry Points
+
+- [Standalone Node.js CLI Runner](https://interview.cognotik.com/cognotik-interview.mjs): Single-file, zero-dependency CLI (`curl -fsSL https://interview.cognotik.com/cognotik-interview.mjs -o cognotik-interview.mjs`) that launches a local browser interview, waits for submission, and emits structured JSON/Markdown.
+- [Cognotik Interview App](https://interview.cognotik.com/): Interactive questionnaire, quiz, and decision-matrix workbench in the browser.
+- [Embeddable Widget](https://interview.cognotik.com/embed.html): Chromeless iframe embed supporting `postMessage` integration.
+
+## Documentation
+
+- [Question & Response Schema](https://interview.cognotik.com/docs/format.md): Complete v1.0 JSON schema, `.interview.md` shorthand, option flags, and `showIf` branching AST.
+- [Node.js CLI Runner Reference](https://interview.cognotik.com/docs/cli.md): CLI options, exit codes, and automated agent invocation patterns.
+- [Domain Model & Timing](https://interview.cognotik.com/docs/model.md): Session state machine, monotonic timing semantics, and deterministic scoring rules.
+- [Embedding Guide](https://interview.cognotik.com/docs/embedding.md): `<cognotik-interview>` Web Component, `mountInterview()`, and iframe protocol.
+- [Architecture Overview](https://interview.cognotik.com/docs/architecture.md): Zero-DOM core engine, platform adapters, and build outputs.
+
+## Related
+
+- [llms.txt](https://interview.cognotik.com/llms.txt): Site discovery index for LLMs.
+- [Tool Overview](https://tools.cognotik.com/interview/): Standalone overview and demo series on Cognotik Tools.
+- [Source Repository](https://github.com/Simiacryptus/interview): Open-source repository for Cognotik Interview.

@@ -1,0 +1,16 @@
+# Cognotik Interview
+
+> Local-first interactive questionnaire, timed quiz, decision matrix, and voice interview workbench for Agent-Human-Agent workflows. Supports text & speech, option comments, real-time offline persistence, and JSON/Markdown/ADR export.
+
+## Main Pages
+
+- [Cognotik Interview App](https://interview.cognotik.com/): Interactive questionnaire, quiz, and decision-matrix workbench in the browser.
+- [Documentation](https://interview.cognotik.com/docs.html): Schema reference, URL/JSON loading, embedding, and CLI/agent integration guide.
+- [Embeddable Widget](https://interview.cognotik.com/embed.html): Standalone embed view for integrating interviews into external pages.
+- [Tool Overview](https://tools.cognotik.com/interview/): Standalone overview and feature summary on Cognotik Tools.
+- [Demo Series](https://tools.cognotik.com/interview/demos/): Narrated Playwright walkthrough episodes.
+
+## Related
+
+- [Cognotik Tools Hub](https://tools.cognotik.com/): Directory of all Cognotik open-source browser tools.
+- [Source Repository](https://github.com/Simiacryptus/interview): Open-source repository for Cognotik Interview.
